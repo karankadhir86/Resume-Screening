@@ -1,0 +1,793 @@
+﻿Candidate_ID,Name,Education_Level,Experience_Years,Skills,Certifications,Past_Job_Titles,Resume_Summary,Job_Role_Applied,Relevance_Score
+C0001,Candidate_1,B.E (ECE),0,"Communication, Excel, Recruitment, HRMS",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Excel.,Data Analyst,0.36
+C0002,Candidate_2,B.Com,0,"Python, SQL, Statistics, Excel",None,Data Analyst,Experienced in data analyst with focus on Statistics.,Data Analyst,0.44
+C0003,Candidate_3,MCA,6,"REST API, Spring Boot, Java, AWS",Udemy Python Bootcamp,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.49
+C0004,Candidate_4,M.Tech (AI),5,"Python, Power BI, Machine Learning, SQL",LinkedIn Power BI,HR Executive,Experienced in data analyst with focus on Statistics.,Data Analyst,0.48
+C0005,Candidate_5,B.Tech (CSE),7,"Accounting, Excel, Financial Modeling, SAP",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.7
+C0006,Candidate_6,B.E (ECE),0,"Spring Boot, Java, REST API, AWS",Coursera Data Science,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.74
+C0007,Candidate_7,M.Sc (Data Science),2,"HRMS, Communication, Excel, Analytics",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.72
+C0008,Candidate_8,B.Sc (IT),8,"C++, REST API, AWS, Spring Boot",Udemy Python Bootcamp,Intern,Experienced in software engineer with focus on AWS.,Data Analyst,0.45
+C0009,Candidate_9,M.Sc (Data Science),0,"Java, Spring Boot, C++, REST API",Google Data Analytics,Software Engineer,Experienced in software engineer with focus on AWS.,Data Analyst,0.9
+C0010,Candidate_10,M.Sc (Data Science),3,"Data Analysis, Content Writing, Google Analytics, SEO",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.81
+C0011,Candidate_11,MCA,4,"Financial Modeling, SAP, Excel, Accounting",Microsoft Certified Data Scientist,Software Engineer,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.36
+C0012,Candidate_12,B.Tech (CSE),1,"C++, REST API, Spring Boot, Java",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.99
+C0013,Candidate_13,MCA,4,"Accounting, SAP, Financial Modeling, Excel",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.38
+C0014,Candidate_14,B.Com,2,"SEO, Content Writing, Google Analytics, Data Analysis",None,Data Analyst,Experienced in marketing with focus on Content Writing.,Data Analyst,0.88
+C0015,Candidate_15,MCA,9,"C++, Spring Boot, Java, REST API",None,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.31
+C0016,Candidate_16,M.Sc (Data Science),4,"Java, C++, Spring Boot, AWS",Google Data Analytics,Intern,Experienced in software engineer with focus on REST API.,Data Analyst,0.86
+C0017,Candidate_17,MCA,2,"REST API, C++, AWS, Spring Boot",Microsoft Certified Data Scientist,Finance Associate,Experienced in software engineer with focus on C++.,Data Analyst,0.79
+C0018,Candidate_18,B.Com,10,"Analytics, Excel, Recruitment, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0019,Candidate_19,MCA,3,"Excel, Accounting, SAP, Financial Modeling",Microsoft Certified Data Scientist,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.89
+C0020,Candidate_20,B.E (ECE),8,"Spring Boot, REST API, Java, AWS",Udemy Python Bootcamp,Finance Associate,Experienced in software engineer with focus on AWS.,Data Analyst,0.63
+C0021,Candidate_21,BCA,6,"Java, AWS, Spring Boot, C++",AWS Cloud Practitioner,Marketing Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.62
+C0022,Candidate_22,B.Tech (CSE),10,"Python, Power BI, Excel, Machine Learning",Microsoft Certified Data Scientist,Software Engineer,Experienced in data analyst with focus on SQL.,Data Analyst,0.67
+C0023,Candidate_23,B.Sc (IT),6,"Spring Boot, REST API, Java, AWS",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on AWS.,Data Analyst,0.37
+C0024,Candidate_24,MCA,0,"SQL, Machine Learning, Power BI, Statistics",Coursera Data Science,Software Engineer,Experienced in data analyst with focus on Power BI.,Data Analyst,0.92
+C0025,Candidate_25,B.Sc (IT),6,"Power BI, Excel, Machine Learning, SQL",Coursera Data Science,Intern,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.99
+C0026,Candidate_26,MCA,10,"Google Analytics, SEO, Data Analysis, Content Writing",Google Data Analytics,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.82
+C0027,Candidate_27,B.Tech (CSE),0,"Financial Modeling, SAP, Accounting, Excel",None,Data Analyst,Experienced in finance with focus on Excel.,Data Analyst,0.35
+C0028,Candidate_28,B.E (ECE),10,"REST API, Java, Spring Boot, AWS",None,Finance Associate,Experienced in software engineer with focus on Java.,Data Analyst,0.73
+C0029,Candidate_29,B.Com,10,"SAP, Excel, Accounting, Financial Modeling",Microsoft Certified Data Scientist,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.39
+C0030,Candidate_30,MBA (HR),7,"Recruitment, Excel, Communication, Analytics",Google Data Analytics,Finance Associate,Experienced in hr analyst with focus on Communication.,Data Analyst,0.65
+C0031,Candidate_31,B.Sc (IT),5,"SQL, Excel, Statistics, Python",Coursera Data Science,Research Assistant,Experienced in data analyst with focus on Statistics.,Data Analyst,0.79
+C0032,Candidate_32,MCA,0,"SAP, Financial Modeling, Accounting, Excel",AWS Cloud Practitioner,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.81
+C0033,Candidate_33,B.Sc (IT),4,"Excel, Communication, HRMS, Analytics",Microsoft Certified Data Scientist,Intern,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.65
+C0034,Candidate_34,MBA (HR),0,"Machine Learning, Power BI, Excel, Python",Google Data Analytics,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.74
+C0035,Candidate_35,MBA (HR),2,"Data Analysis, Content Writing, SEO, Google Analytics",Google Data Analytics,Intern,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.68
+C0036,Candidate_36,M.Sc (Data Science),9,"Excel, Financial Modeling, Accounting, SAP",AWS Cloud Practitioner,HR Executive,Experienced in finance with focus on Accounting.,Data Analyst,0.92
+C0037,Candidate_37,M.Tech (AI),10,"Java, Spring Boot, REST API, C++",None,Intern,Experienced in software engineer with focus on C++.,Data Analyst,0.94
+C0038,Candidate_38,M.Tech (AI),2,"REST API, Java, AWS, C++",LinkedIn Power BI,Marketing Analyst,Experienced in software engineer with focus on C++.,Data Analyst,0.48
+C0039,Candidate_39,B.E (ECE),6,"Power BI, SQL, Statistics, Machine Learning",AWS Cloud Practitioner,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.45
+C0040,Candidate_40,M.Tech (AI),6,"HRMS, Recruitment, Communication, Excel",Udemy Python Bootcamp,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.77
+C0041,Candidate_41,MCA,5,"Python, Excel, SQL, Statistics",AWS Cloud Practitioner,Data Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.71
+C0042,Candidate_42,M.Sc (Data Science),5,"SEO, Google Analytics, Data Analysis, Content Writing",Google Data Analytics,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.3
+C0043,Candidate_43,MCA,10,"Spring Boot, REST API, Java, C++",None,HR Executive,Experienced in software engineer with focus on Java.,Data Analyst,0.8
+C0044,Candidate_44,MBA (HR),8,"Analytics, HRMS, Communication, Excel",None,Software Engineer,Experienced in hr analyst with focus on Communication.,Data Analyst,0.59
+C0045,Candidate_45,B.Com,10,"AWS, Spring Boot, C++, Java",AWS Cloud Practitioner,HR Executive,Experienced in software engineer with focus on C++.,Data Analyst,0.6
+C0046,Candidate_46,M.Sc (Data Science),7,"Data Analysis, Content Writing, SEO, Google Analytics",LinkedIn Power BI,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.75
+C0047,Candidate_47,MBA (HR),8,"SAP, Accounting, Financial Modeling, Excel",Microsoft Certified Data Scientist,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.4
+C0048,Candidate_48,B.Tech (CSE),3,"SEO, Google Analytics, Content Writing, Data Analysis",Udemy Python Bootcamp,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.64
+C0049,Candidate_49,M.Tech (AI),2,"Python, Power BI, SQL, Machine Learning",LinkedIn Power BI,Intern,Experienced in data analyst with focus on Statistics.,Data Analyst,0.62
+C0050,Candidate_50,MCA,3,"Power BI, SQL, Machine Learning, Excel",None,Finance Associate,Experienced in data analyst with focus on Statistics.,Data Analyst,0.52
+C0051,Candidate_51,BCA,9,"Financial Modeling, SAP, Excel, Accounting",Udemy Python Bootcamp,Research Assistant,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.61
+C0052,Candidate_52,M.Tech (AI),10,"Excel, Analytics, HRMS, Recruitment",AWS Cloud Practitioner,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.79
+C0053,Candidate_53,M.Tech (AI),4,"HRMS, Recruitment, Analytics, Excel",Microsoft Certified Data Scientist,Marketing Analyst,Experienced in hr analyst with focus on Communication.,Data Analyst,0.79
+C0054,Candidate_54,B.E (ECE),6,"Content Writing, Data Analysis, Google Analytics, SEO",Google Data Analytics,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0055,Candidate_55,B.Tech (CSE),9,"Data Analysis, SEO, Google Analytics, Content Writing",LinkedIn Power BI,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.67
+C0056,Candidate_56,MCA,9,"REST API, C++, AWS, Spring Boot",Coursera Data Science,Data Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.53
+C0057,Candidate_57,B.Com,2,"Google Analytics, Content Writing, SEO, Data Analysis",None,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.36
+C0058,Candidate_58,B.Com,2,"Google Analytics, SEO, Data Analysis, Content Writing",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.53
+C0059,Candidate_59,B.Com,4,"Content Writing, SEO, Google Analytics, Data Analysis",Udemy Python Bootcamp,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.99
+C0060,Candidate_60,M.Sc (Data Science),3,"Machine Learning, Python, Statistics, Power BI",Microsoft Certified Data Scientist,Research Assistant,Experienced in data analyst with focus on Python.,Data Analyst,0.73
+C0061,Candidate_61,M.Tech (AI),2,"SEO, Content Writing, Data Analysis, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.42
+C0062,Candidate_62,B.E (ECE),2,"Recruitment, Excel, Communication, HRMS",Coursera Data Science,Intern,Experienced in hr analyst with focus on Communication.,Data Analyst,0.35
+C0063,Candidate_63,M.Tech (AI),1,"Excel, Recruitment, HRMS, Analytics",AWS Cloud Practitioner,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.76
+C0064,Candidate_64,B.E (ECE),8,"Recruitment, Analytics, Communication, Excel",Coursera Data Science,HR Executive,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.79
+C0065,Candidate_65,B.Com,2,"SAP, Financial Modeling, Excel, Accounting",Coursera Data Science,Research Assistant,Experienced in finance with focus on SAP.,Data Analyst,0.52
+C0066,Candidate_66,M.Tech (AI),1,"Analytics, Communication, Excel, HRMS",AWS Cloud Practitioner,Data Analyst,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.89
+C0067,Candidate_67,B.Sc (IT),7,"Spring Boot, AWS, C++, REST API",None,Intern,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.68
+C0068,Candidate_68,MCA,3,"SQL, Power BI, Statistics, Excel",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.63
+C0069,Candidate_69,BCA,7,"Python, Excel, SQL, Power BI",Udemy Python Bootcamp,Software Engineer,Experienced in data analyst with focus on Excel.,Data Analyst,0.76
+C0070,Candidate_70,M.Sc (Data Science),7,"SAP, Excel, Financial Modeling, Accounting",Udemy Python Bootcamp,Marketing Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.51
+C0071,Candidate_71,M.Tech (AI),1,"Spring Boot, Java, AWS, REST API",Microsoft Certified Data Scientist,Software Engineer,Experienced in software engineer with focus on REST API.,Data Analyst,0.49
+C0072,Candidate_72,MCA,9,"Recruitment, Communication, Analytics, Excel",AWS Cloud Practitioner,Software Engineer,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0073,Candidate_73,MCA,2,"Recruitment, Excel, HRMS, Communication",Udemy Python Bootcamp,Software Engineer,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.37
+C0074,Candidate_74,B.Tech (CSE),9,"Analytics, Excel, Communication, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.95
+C0075,Candidate_75,BCA,1,"Power BI, Machine Learning, Python, Excel",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Python.,Data Analyst,0.4
+C0076,Candidate_76,MBA (HR),1,"Java, REST API, Spring Boot, AWS",LinkedIn Power BI,Finance Associate,Experienced in software engineer with focus on REST API.,Data Analyst,0.61
+C0077,Candidate_77,BCA,4,"Financial Modeling, Excel, Accounting, SAP",LinkedIn Power BI,Software Engineer,Experienced in finance with focus on Excel.,Data Analyst,0.48
+C0078,Candidate_78,B.E (ECE),2,"C++, Java, REST API, Spring Boot",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.62
+C0079,Candidate_79,B.Tech (CSE),3,"HRMS, Analytics, Recruitment, Excel",AWS Cloud Practitioner,Research Assistant,Experienced in hr analyst with focus on Excel.,Data Analyst,0.76
+C0080,Candidate_80,M.Tech (AI),6,"Statistics, SQL, Machine Learning, Power BI",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Python.,Data Analyst,0.34
+C0081,Candidate_81,MBA (HR),9,"SAP, Excel, Accounting, Financial Modeling",Udemy Python Bootcamp,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.95
+C0082,Candidate_82,MCA,8,"Data Analysis, SEO, Content Writing, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.32
+C0083,Candidate_83,M.Tech (AI),10,"Accounting, SAP, Excel, Financial Modeling",LinkedIn Power BI,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.62
+C0084,Candidate_84,BCA,4,"AWS, REST API, Spring Boot, C++",Google Data Analytics,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.58
+C0085,Candidate_85,M.Sc (Data Science),10,"SQL, Excel, Power BI, Statistics",Coursera Data Science,HR Executive,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.95
+C0086,Candidate_86,MCA,0,"SEO, Google Analytics, Content Writing, Data Analysis",Google Data Analytics,Research Assistant,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.9
+C0087,Candidate_87,B.Tech (CSE),10,"Financial Modeling, Excel, Accounting, SAP",None,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.73
+C0088,Candidate_88,B.Tech (CSE),3,"Excel, Communication, Analytics, HRMS",Udemy Python Bootcamp,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.32
+C0089,Candidate_89,M.Tech (AI),2,"Excel, Recruitment, HRMS, Communication",Google Data Analytics,Software Engineer,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.62
+C0090,Candidate_90,B.E (ECE),10,"REST API, Spring Boot, AWS, C++",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on REST API.,Data Analyst,0.98
+C0091,Candidate_91,M.Tech (AI),7,"Excel, Financial Modeling, Accounting, SAP",LinkedIn Power BI,Data Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.83
+C0092,Candidate_92,B.Com,5,"SAP, Accounting, Excel, Financial Modeling",LinkedIn Power BI,Finance Associate,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.9
+C0093,Candidate_93,BCA,8,"Content Writing, Google Analytics, Data Analysis, SEO",AWS Cloud Practitioner,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.98
+C0094,Candidate_94,M.Tech (AI),9,"Google Analytics, Data Analysis, SEO, Content Writing",Udemy Python Bootcamp,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0095,Candidate_95,B.Sc (IT),7,"SQL, Statistics, Excel, Python",LinkedIn Power BI,Research Assistant,Experienced in data analyst with focus on Power BI.,Data Analyst,0.37
+C0096,Candidate_96,BCA,0,"REST API, C++, Java, AWS",LinkedIn Power BI,HR Executive,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.73
+C0097,Candidate_97,B.Com,10,"Excel, Statistics, Power BI, SQL",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Power BI.,Data Analyst,0.9
+C0098,Candidate_98,B.Tech (CSE),9,"SQL, Excel, Machine Learning, Statistics",Google Data Analytics,Marketing Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.82
+C0099,Candidate_99,B.E (ECE),7,"Spring Boot, Java, REST API, C++",LinkedIn Power BI,Data Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.55
+C0001,Candidate_1,B.E (ECE),0,"Communication, Excel, Recruitment, HRMS",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Excel.,Data Analyst,0.36
+C0002,Candidate_2,B.Com,0,"Python, SQL, Statistics, Excel",None,Data Analyst,Experienced in data analyst with focus on Statistics.,Data Analyst,0.44
+C0003,Candidate_3,MCA,6,"REST API, Spring Boot, Java, AWS",Udemy Python Bootcamp,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.49
+C0004,Candidate_4,M.Tech (AI),5,"Python, Power BI, Machine Learning, SQL",LinkedIn Power BI,HR Executive,Experienced in data analyst with focus on Statistics.,Data Analyst,0.48
+C0005,Candidate_5,B.Tech (CSE),7,"Accounting, Excel, Financial Modeling, SAP",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.7
+C0006,Candidate_6,B.E (ECE),0,"Spring Boot, Java, REST API, AWS",Coursera Data Science,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.74
+C0007,Candidate_7,M.Sc (Data Science),2,"HRMS, Communication, Excel, Analytics",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.72
+C0008,Candidate_8,B.Sc (IT),8,"C++, REST API, AWS, Spring Boot",Udemy Python Bootcamp,Intern,Experienced in software engineer with focus on AWS.,Data Analyst,0.45
+C0009,Candidate_9,M.Sc (Data Science),0,"Java, Spring Boot, C++, REST API",Google Data Analytics,Software Engineer,Experienced in software engineer with focus on AWS.,Data Analyst,0.9
+C0010,Candidate_10,M.Sc (Data Science),3,"Data Analysis, Content Writing, Google Analytics, SEO",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.81
+C0011,Candidate_11,MCA,4,"Financial Modeling, SAP, Excel, Accounting",Microsoft Certified Data Scientist,Software Engineer,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.36
+C0012,Candidate_12,B.Tech (CSE),1,"C++, REST API, Spring Boot, Java",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.99
+C0013,Candidate_13,MCA,4,"Accounting, SAP, Financial Modeling, Excel",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.38
+C0014,Candidate_14,B.Com,2,"SEO, Content Writing, Google Analytics, Data Analysis",None,Data Analyst,Experienced in marketing with focus on Content Writing.,Data Analyst,0.88
+C0015,Candidate_15,MCA,9,"C++, Spring Boot, Java, REST API",None,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.31
+C0016,Candidate_16,M.Sc (Data Science),4,"Java, C++, Spring Boot, AWS",Google Data Analytics,Intern,Experienced in software engineer with focus on REST API.,Data Analyst,0.86
+C0017,Candidate_17,MCA,2,"REST API, C++, AWS, Spring Boot",Microsoft Certified Data Scientist,Finance Associate,Experienced in software engineer with focus on C++.,Data Analyst,0.79
+C0018,Candidate_18,B.Com,10,"Analytics, Excel, Recruitment, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0019,Candidate_19,MCA,3,"Excel, Accounting, SAP, Financial Modeling",Microsoft Certified Data Scientist,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.89
+C0020,Candidate_20,B.E (ECE),8,"Spring Boot, REST API, Java, AWS",Udemy Python Bootcamp,Finance Associate,Experienced in software engineer with focus on AWS.,Data Analyst,0.63
+C0021,Candidate_21,BCA,6,"Java, AWS, Spring Boot, C++",AWS Cloud Practitioner,Marketing Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.62
+C0022,Candidate_22,B.Tech (CSE),10,"Python, Power BI, Excel, Machine Learning",Microsoft Certified Data Scientist,Software Engineer,Experienced in data analyst with focus on SQL.,Data Analyst,0.67
+C0023,Candidate_23,B.Sc (IT),6,"Spring Boot, REST API, Java, AWS",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on AWS.,Data Analyst,0.37
+C0024,Candidate_24,MCA,0,"SQL, Machine Learning, Power BI, Statistics",Coursera Data Science,Software Engineer,Experienced in data analyst with focus on Power BI.,Data Analyst,0.92
+C0025,Candidate_25,B.Sc (IT),6,"Power BI, Excel, Machine Learning, SQL",Coursera Data Science,Intern,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.99
+C0026,Candidate_26,MCA,10,"Google Analytics, SEO, Data Analysis, Content Writing",Google Data Analytics,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.82
+C0027,Candidate_27,B.Tech (CSE),0,"Financial Modeling, SAP, Accounting, Excel",None,Data Analyst,Experienced in finance with focus on Excel.,Data Analyst,0.35
+C0028,Candidate_28,B.E (ECE),10,"REST API, Java, Spring Boot, AWS",None,Finance Associate,Experienced in software engineer with focus on Java.,Data Analyst,0.73
+C0029,Candidate_29,B.Com,10,"SAP, Excel, Accounting, Financial Modeling",Microsoft Certified Data Scientist,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.39
+C0030,Candidate_30,MBA (HR),7,"Recruitment, Excel, Communication, Analytics",Google Data Analytics,Finance Associate,Experienced in hr analyst with focus on Communication.,Data Analyst,0.65
+C0031,Candidate_31,B.Sc (IT),5,"SQL, Excel, Statistics, Python",Coursera Data Science,Research Assistant,Experienced in data analyst with focus on Statistics.,Data Analyst,0.79
+C0032,Candidate_32,MCA,0,"SAP, Financial Modeling, Accounting, Excel",AWS Cloud Practitioner,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.81
+C0033,Candidate_33,B.Sc (IT),4,"Excel, Communication, HRMS, Analytics",Microsoft Certified Data Scientist,Intern,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.65
+C0034,Candidate_34,MBA (HR),0,"Machine Learning, Power BI, Excel, Python",Google Data Analytics,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.74
+C0035,Candidate_35,MBA (HR),2,"Data Analysis, Content Writing, SEO, Google Analytics",Google Data Analytics,Intern,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.68
+C0036,Candidate_36,M.Sc (Data Science),9,"Excel, Financial Modeling, Accounting, SAP",AWS Cloud Practitioner,HR Executive,Experienced in finance with focus on Accounting.,Data Analyst,0.92
+C0037,Candidate_37,M.Tech (AI),10,"Java, Spring Boot, REST API, C++",None,Intern,Experienced in software engineer with focus on C++.,Data Analyst,0.94
+C0038,Candidate_38,M.Tech (AI),2,"REST API, Java, AWS, C++",LinkedIn Power BI,Marketing Analyst,Experienced in software engineer with focus on C++.,Data Analyst,0.48
+C0039,Candidate_39,B.E (ECE),6,"Power BI, SQL, Statistics, Machine Learning",AWS Cloud Practitioner,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.45
+C0040,Candidate_40,M.Tech (AI),6,"HRMS, Recruitment, Communication, Excel",Udemy Python Bootcamp,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.77
+C0041,Candidate_41,MCA,5,"Python, Excel, SQL, Statistics",AWS Cloud Practitioner,Data Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.71
+C0042,Candidate_42,M.Sc (Data Science),5,"SEO, Google Analytics, Data Analysis, Content Writing",Google Data Analytics,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.3
+C0043,Candidate_43,MCA,10,"Spring Boot, REST API, Java, C++",None,HR Executive,Experienced in software engineer with focus on Java.,Data Analyst,0.8
+C0044,Candidate_44,MBA (HR),8,"Analytics, HRMS, Communication, Excel",None,Software Engineer,Experienced in hr analyst with focus on Communication.,Data Analyst,0.59
+C0045,Candidate_45,B.Com,10,"AWS, Spring Boot, C++, Java",AWS Cloud Practitioner,HR Executive,Experienced in software engineer with focus on C++.,Data Analyst,0.6
+C0046,Candidate_46,M.Sc (Data Science),7,"Data Analysis, Content Writing, SEO, Google Analytics",LinkedIn Power BI,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.75
+C0047,Candidate_47,MBA (HR),8,"SAP, Accounting, Financial Modeling, Excel",Microsoft Certified Data Scientist,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.4
+C0048,Candidate_48,B.Tech (CSE),3,"SEO, Google Analytics, Content Writing, Data Analysis",Udemy Python Bootcamp,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.64
+C0049,Candidate_49,M.Tech (AI),2,"Python, Power BI, SQL, Machine Learning",LinkedIn Power BI,Intern,Experienced in data analyst with focus on Statistics.,Data Analyst,0.62
+C0050,Candidate_50,MCA,3,"Power BI, SQL, Machine Learning, Excel",None,Finance Associate,Experienced in data analyst with focus on Statistics.,Data Analyst,0.52
+C0051,Candidate_51,BCA,9,"Financial Modeling, SAP, Excel, Accounting",Udemy Python Bootcamp,Research Assistant,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.61
+C0052,Candidate_52,M.Tech (AI),10,"Excel, Analytics, HRMS, Recruitment",AWS Cloud Practitioner,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.79
+C0053,Candidate_53,M.Tech (AI),4,"HRMS, Recruitment, Analytics, Excel",Microsoft Certified Data Scientist,Marketing Analyst,Experienced in hr analyst with focus on Communication.,Data Analyst,0.79
+C0054,Candidate_54,B.E (ECE),6,"Content Writing, Data Analysis, Google Analytics, SEO",Google Data Analytics,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0055,Candidate_55,B.Tech (CSE),9,"Data Analysis, SEO, Google Analytics, Content Writing",LinkedIn Power BI,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.67
+C0056,Candidate_56,MCA,9,"REST API, C++, AWS, Spring Boot",Coursera Data Science,Data Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.53
+C0057,Candidate_57,B.Com,2,"Google Analytics, Content Writing, SEO, Data Analysis",None,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.36
+C0058,Candidate_58,B.Com,2,"Google Analytics, SEO, Data Analysis, Content Writing",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.53
+C0059,Candidate_59,B.Com,4,"Content Writing, SEO, Google Analytics, Data Analysis",Udemy Python Bootcamp,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.99
+C0060,Candidate_60,M.Sc (Data Science),3,"Machine Learning, Python, Statistics, Power BI",Microsoft Certified Data Scientist,Research Assistant,Experienced in data analyst with focus on Python.,Data Analyst,0.73
+C0061,Candidate_61,M.Tech (AI),2,"SEO, Content Writing, Data Analysis, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.42
+C0062,Candidate_62,B.E (ECE),2,"Recruitment, Excel, Communication, HRMS",Coursera Data Science,Intern,Experienced in hr analyst with focus on Communication.,Data Analyst,0.35
+C0063,Candidate_63,M.Tech (AI),1,"Excel, Recruitment, HRMS, Analytics",AWS Cloud Practitioner,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.76
+C0064,Candidate_64,B.E (ECE),8,"Recruitment, Analytics, Communication, Excel",Coursera Data Science,HR Executive,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.79
+C0065,Candidate_65,B.Com,2,"SAP, Financial Modeling, Excel, Accounting",Coursera Data Science,Research Assistant,Experienced in finance with focus on SAP.,Data Analyst,0.52
+C0066,Candidate_66,M.Tech (AI),1,"Analytics, Communication, Excel, HRMS",AWS Cloud Practitioner,Data Analyst,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.89
+C0067,Candidate_67,B.Sc (IT),7,"Spring Boot, AWS, C++, REST API",None,Intern,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.68
+C0068,Candidate_68,MCA,3,"SQL, Power BI, Statistics, Excel",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.63
+C0069,Candidate_69,BCA,7,"Python, Excel, SQL, Power BI",Udemy Python Bootcamp,Software Engineer,Experienced in data analyst with focus on Excel.,Data Analyst,0.76
+C0070,Candidate_70,M.Sc (Data Science),7,"SAP, Excel, Financial Modeling, Accounting",Udemy Python Bootcamp,Marketing Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.51
+C0071,Candidate_71,M.Tech (AI),1,"Spring Boot, Java, AWS, REST API",Microsoft Certified Data Scientist,Software Engineer,Experienced in software engineer with focus on REST API.,Data Analyst,0.49
+C0072,Candidate_72,MCA,9,"Recruitment, Communication, Analytics, Excel",AWS Cloud Practitioner,Software Engineer,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0073,Candidate_73,MCA,2,"Recruitment, Excel, HRMS, Communication",Udemy Python Bootcamp,Software Engineer,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.37
+C0074,Candidate_74,B.Tech (CSE),9,"Analytics, Excel, Communication, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.95
+C0075,Candidate_75,BCA,1,"Power BI, Machine Learning, Python, Excel",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Python.,Data Analyst,0.4
+C0076,Candidate_76,MBA (HR),1,"Java, REST API, Spring Boot, AWS",LinkedIn Power BI,Finance Associate,Experienced in software engineer with focus on REST API.,Data Analyst,0.61
+C0077,Candidate_77,BCA,4,"Financial Modeling, Excel, Accounting, SAP",LinkedIn Power BI,Software Engineer,Experienced in finance with focus on Excel.,Data Analyst,0.48
+C0078,Candidate_78,B.E (ECE),2,"C++, Java, REST API, Spring Boot",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.62
+C0079,Candidate_79,B.Tech (CSE),3,"HRMS, Analytics, Recruitment, Excel",AWS Cloud Practitioner,Research Assistant,Experienced in hr analyst with focus on Excel.,Data Analyst,0.76
+C0080,Candidate_80,M.Tech (AI),6,"Statistics, SQL, Machine Learning, Power BI",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Python.,Data Analyst,0.34
+C0081,Candidate_81,MBA (HR),9,"SAP, Excel, Accounting, Financial Modeling",Udemy Python Bootcamp,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.95
+C0082,Candidate_82,MCA,8,"Data Analysis, SEO, Content Writing, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.32
+C0083,Candidate_83,M.Tech (AI),10,"Accounting, SAP, Excel, Financial Modeling",LinkedIn Power BI,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.62
+C0084,Candidate_84,BCA,4,"AWS, REST API, Spring Boot, C++",Google Data Analytics,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.58
+C0085,Candidate_85,M.Sc (Data Science),10,"SQL, Excel, Power BI, Statistics",Coursera Data Science,HR Executive,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.95
+C0086,Candidate_86,MCA,0,"SEO, Google Analytics, Content Writing, Data Analysis",Google Data Analytics,Research Assistant,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.9
+C0087,Candidate_87,B.Tech (CSE),10,"Financial Modeling, Excel, Accounting, SAP",None,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.73
+C0088,Candidate_88,B.Tech (CSE),3,"Excel, Communication, Analytics, HRMS",Udemy Python Bootcamp,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.32
+C0089,Candidate_89,M.Tech (AI),2,"Excel, Recruitment, HRMS, Communication",Google Data Analytics,Software Engineer,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.62
+C0090,Candidate_90,B.E (ECE),10,"REST API, Spring Boot, AWS, C++",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on REST API.,Data Analyst,0.98
+C0091,Candidate_91,M.Tech (AI),7,"Excel, Financial Modeling, Accounting, SAP",LinkedIn Power BI,Data Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.83
+C0092,Candidate_92,B.Com,5,"SAP, Accounting, Excel, Financial Modeling",LinkedIn Power BI,Finance Associate,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.9
+C0093,Candidate_93,BCA,8,"Content Writing, Google Analytics, Data Analysis, SEO",AWS Cloud Practitioner,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.98
+C0094,Candidate_94,M.Tech (AI),9,"Google Analytics, Data Analysis, SEO, Content Writing",Udemy Python Bootcamp,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0095,Candidate_95,B.Sc (IT),7,"SQL, Statistics, Excel, Python",LinkedIn Power BI,Research Assistant,Experienced in data analyst with focus on Power BI.,Data Analyst,0.37
+C0096,Candidate_96,BCA,0,"REST API, C++, Java, AWS",LinkedIn Power BI,HR Executive,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.73
+C0097,Candidate_97,B.Com,10,"Excel, Statistics, Power BI, SQL",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Power BI.,Data Analyst,0.9
+C0098,Candidate_98,B.Tech (CSE),9,"SQL, Excel, Machine Learning, Statistics",Google Data Analytics,Marketing Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.82
+C0099,Candidate_99,B.E (ECE),7,"Spring Boot, Java, REST API, C++",LinkedIn Power BI,Data Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.55
+C0001,Candidate_1,B.E (ECE),0,"Communication, Excel, Recruitment, HRMS",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Excel.,Data Analyst,0.36
+C0002,Candidate_2,B.Com,0,"Python, SQL, Statistics, Excel",None,Data Analyst,Experienced in data analyst with focus on Statistics.,Data Analyst,0.44
+C0003,Candidate_3,MCA,6,"REST API, Spring Boot, Java, AWS",Udemy Python Bootcamp,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.49
+C0004,Candidate_4,M.Tech (AI),5,"Python, Power BI, Machine Learning, SQL",LinkedIn Power BI,HR Executive,Experienced in data analyst with focus on Statistics.,Data Analyst,0.48
+C0005,Candidate_5,B.Tech (CSE),7,"Accounting, Excel, Financial Modeling, SAP",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.7
+C0006,Candidate_6,B.E (ECE),0,"Spring Boot, Java, REST API, AWS",Coursera Data Science,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.74
+C0007,Candidate_7,M.Sc (Data Science),2,"HRMS, Communication, Excel, Analytics",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.72
+C0008,Candidate_8,B.Sc (IT),8,"C++, REST API, AWS, Spring Boot",Udemy Python Bootcamp,Intern,Experienced in software engineer with focus on AWS.,Data Analyst,0.45
+C0009,Candidate_9,M.Sc (Data Science),0,"Java, Spring Boot, C++, REST API",Google Data Analytics,Software Engineer,Experienced in software engineer with focus on AWS.,Data Analyst,0.9
+C0010,Candidate_10,M.Sc (Data Science),3,"Data Analysis, Content Writing, Google Analytics, SEO",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.81
+C0011,Candidate_11,MCA,4,"Financial Modeling, SAP, Excel, Accounting",Microsoft Certified Data Scientist,Software Engineer,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.36
+C0012,Candidate_12,B.Tech (CSE),1,"C++, REST API, Spring Boot, Java",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.99
+C0013,Candidate_13,MCA,4,"Accounting, SAP, Financial Modeling, Excel",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.38
+C0014,Candidate_14,B.Com,2,"SEO, Content Writing, Google Analytics, Data Analysis",None,Data Analyst,Experienced in marketing with focus on Content Writing.,Data Analyst,0.88
+C0015,Candidate_15,MCA,9,"C++, Spring Boot, Java, REST API",None,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.31
+C0016,Candidate_16,M.Sc (Data Science),4,"Java, C++, Spring Boot, AWS",Google Data Analytics,Intern,Experienced in software engineer with focus on REST API.,Data Analyst,0.86
+C0017,Candidate_17,MCA,2,"REST API, C++, AWS, Spring Boot",Microsoft Certified Data Scientist,Finance Associate,Experienced in software engineer with focus on C++.,Data Analyst,0.79
+C0018,Candidate_18,B.Com,10,"Analytics, Excel, Recruitment, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0019,Candidate_19,MCA,3,"Excel, Accounting, SAP, Financial Modeling",Microsoft Certified Data Scientist,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.89
+C0020,Candidate_20,B.E (ECE),8,"Spring Boot, REST API, Java, AWS",Udemy Python Bootcamp,Finance Associate,Experienced in software engineer with focus on AWS.,Data Analyst,0.63
+C0021,Candidate_21,BCA,6,"Java, AWS, Spring Boot, C++",AWS Cloud Practitioner,Marketing Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.62
+C0022,Candidate_22,B.Tech (CSE),10,"Python, Power BI, Excel, Machine Learning",Microsoft Certified Data Scientist,Software Engineer,Experienced in data analyst with focus on SQL.,Data Analyst,0.67
+C0023,Candidate_23,B.Sc (IT),6,"Spring Boot, REST API, Java, AWS",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on AWS.,Data Analyst,0.37
+C0024,Candidate_24,MCA,0,"SQL, Machine Learning, Power BI, Statistics",Coursera Data Science,Software Engineer,Experienced in data analyst with focus on Power BI.,Data Analyst,0.92
+C0025,Candidate_25,B.Sc (IT),6,"Power BI, Excel, Machine Learning, SQL",Coursera Data Science,Intern,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.99
+C0026,Candidate_26,MCA,10,"Google Analytics, SEO, Data Analysis, Content Writing",Google Data Analytics,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.82
+C0027,Candidate_27,B.Tech (CSE),0,"Financial Modeling, SAP, Accounting, Excel",None,Data Analyst,Experienced in finance with focus on Excel.,Data Analyst,0.35
+C0028,Candidate_28,B.E (ECE),10,"REST API, Java, Spring Boot, AWS",None,Finance Associate,Experienced in software engineer with focus on Java.,Data Analyst,0.73
+C0029,Candidate_29,B.Com,10,"SAP, Excel, Accounting, Financial Modeling",Microsoft Certified Data Scientist,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.39
+C0030,Candidate_30,MBA (HR),7,"Recruitment, Excel, Communication, Analytics",Google Data Analytics,Finance Associate,Experienced in hr analyst with focus on Communication.,Data Analyst,0.65
+C0031,Candidate_31,B.Sc (IT),5,"SQL, Excel, Statistics, Python",Coursera Data Science,Research Assistant,Experienced in data analyst with focus on Statistics.,Data Analyst,0.79
+C0032,Candidate_32,MCA,0,"SAP, Financial Modeling, Accounting, Excel",AWS Cloud Practitioner,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.81
+C0033,Candidate_33,B.Sc (IT),4,"Excel, Communication, HRMS, Analytics",Microsoft Certified Data Scientist,Intern,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.65
+C0034,Candidate_34,MBA (HR),0,"Machine Learning, Power BI, Excel, Python",Google Data Analytics,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.74
+C0035,Candidate_35,MBA (HR),2,"Data Analysis, Content Writing, SEO, Google Analytics",Google Data Analytics,Intern,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.68
+C0036,Candidate_36,M.Sc (Data Science),9,"Excel, Financial Modeling, Accounting, SAP",AWS Cloud Practitioner,HR Executive,Experienced in finance with focus on Accounting.,Data Analyst,0.92
+C0037,Candidate_37,M.Tech (AI),10,"Java, Spring Boot, REST API, C++",None,Intern,Experienced in software engineer with focus on C++.,Data Analyst,0.94
+C0038,Candidate_38,M.Tech (AI),2,"REST API, Java, AWS, C++",LinkedIn Power BI,Marketing Analyst,Experienced in software engineer with focus on C++.,Data Analyst,0.48
+C0039,Candidate_39,B.E (ECE),6,"Power BI, SQL, Statistics, Machine Learning",AWS Cloud Practitioner,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.45
+C0040,Candidate_40,M.Tech (AI),6,"HRMS, Recruitment, Communication, Excel",Udemy Python Bootcamp,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.77
+C0041,Candidate_41,MCA,5,"Python, Excel, SQL, Statistics",AWS Cloud Practitioner,Data Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.71
+C0042,Candidate_42,M.Sc (Data Science),5,"SEO, Google Analytics, Data Analysis, Content Writing",Google Data Analytics,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.3
+C0043,Candidate_43,MCA,10,"Spring Boot, REST API, Java, C++",None,HR Executive,Experienced in software engineer with focus on Java.,Data Analyst,0.8
+C0044,Candidate_44,MBA (HR),8,"Analytics, HRMS, Communication, Excel",None,Software Engineer,Experienced in hr analyst with focus on Communication.,Data Analyst,0.59
+C0045,Candidate_45,B.Com,10,"AWS, Spring Boot, C++, Java",AWS Cloud Practitioner,HR Executive,Experienced in software engineer with focus on C++.,Data Analyst,0.6
+C0046,Candidate_46,M.Sc (Data Science),7,"Data Analysis, Content Writing, SEO, Google Analytics",LinkedIn Power BI,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.75
+C0047,Candidate_47,MBA (HR),8,"SAP, Accounting, Financial Modeling, Excel",Microsoft Certified Data Scientist,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.4
+C0048,Candidate_48,B.Tech (CSE),3,"SEO, Google Analytics, Content Writing, Data Analysis",Udemy Python Bootcamp,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.64
+C0049,Candidate_49,M.Tech (AI),2,"Python, Power BI, SQL, Machine Learning",LinkedIn Power BI,Intern,Experienced in data analyst with focus on Statistics.,Data Analyst,0.62
+C0050,Candidate_50,MCA,3,"Power BI, SQL, Machine Learning, Excel",None,Finance Associate,Experienced in data analyst with focus on Statistics.,Data Analyst,0.52
+C0051,Candidate_51,BCA,9,"Financial Modeling, SAP, Excel, Accounting",Udemy Python Bootcamp,Research Assistant,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.61
+C0052,Candidate_52,M.Tech (AI),10,"Excel, Analytics, HRMS, Recruitment",AWS Cloud Practitioner,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.79
+C0053,Candidate_53,M.Tech (AI),4,"HRMS, Recruitment, Analytics, Excel",Microsoft Certified Data Scientist,Marketing Analyst,Experienced in hr analyst with focus on Communication.,Data Analyst,0.79
+C0054,Candidate_54,B.E (ECE),6,"Content Writing, Data Analysis, Google Analytics, SEO",Google Data Analytics,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0055,Candidate_55,B.Tech (CSE),9,"Data Analysis, SEO, Google Analytics, Content Writing",LinkedIn Power BI,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.67
+C0056,Candidate_56,MCA,9,"REST API, C++, AWS, Spring Boot",Coursera Data Science,Data Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.53
+C0057,Candidate_57,B.Com,2,"Google Analytics, Content Writing, SEO, Data Analysis",None,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.36
+C0058,Candidate_58,B.Com,2,"Google Analytics, SEO, Data Analysis, Content Writing",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.53
+C0059,Candidate_59,B.Com,4,"Content Writing, SEO, Google Analytics, Data Analysis",Udemy Python Bootcamp,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.99
+C0060,Candidate_60,M.Sc (Data Science),3,"Machine Learning, Python, Statistics, Power BI",Microsoft Certified Data Scientist,Research Assistant,Experienced in data analyst with focus on Python.,Data Analyst,0.73
+C0061,Candidate_61,M.Tech (AI),2,"SEO, Content Writing, Data Analysis, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.42
+C0062,Candidate_62,B.E (ECE),2,"Recruitment, Excel, Communication, HRMS",Coursera Data Science,Intern,Experienced in hr analyst with focus on Communication.,Data Analyst,0.35
+C0063,Candidate_63,M.Tech (AI),1,"Excel, Recruitment, HRMS, Analytics",AWS Cloud Practitioner,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.76
+C0064,Candidate_64,B.E (ECE),8,"Recruitment, Analytics, Communication, Excel",Coursera Data Science,HR Executive,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.79
+C0065,Candidate_65,B.Com,2,"SAP, Financial Modeling, Excel, Accounting",Coursera Data Science,Research Assistant,Experienced in finance with focus on SAP.,Data Analyst,0.52
+C0066,Candidate_66,M.Tech (AI),1,"Analytics, Communication, Excel, HRMS",AWS Cloud Practitioner,Data Analyst,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.89
+C0067,Candidate_67,B.Sc (IT),7,"Spring Boot, AWS, C++, REST API",None,Intern,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.68
+C0068,Candidate_68,MCA,3,"SQL, Power BI, Statistics, Excel",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.63
+C0069,Candidate_69,BCA,7,"Python, Excel, SQL, Power BI",Udemy Python Bootcamp,Software Engineer,Experienced in data analyst with focus on Excel.,Data Analyst,0.76
+C0070,Candidate_70,M.Sc (Data Science),7,"SAP, Excel, Financial Modeling, Accounting",Udemy Python Bootcamp,Marketing Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.51
+C0071,Candidate_71,M.Tech (AI),1,"Spring Boot, Java, AWS, REST API",Microsoft Certified Data Scientist,Software Engineer,Experienced in software engineer with focus on REST API.,Data Analyst,0.49
+C0072,Candidate_72,MCA,9,"Recruitment, Communication, Analytics, Excel",AWS Cloud Practitioner,Software Engineer,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0073,Candidate_73,MCA,2,"Recruitment, Excel, HRMS, Communication",Udemy Python Bootcamp,Software Engineer,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.37
+C0074,Candidate_74,B.Tech (CSE),9,"Analytics, Excel, Communication, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.95
+C0075,Candidate_75,BCA,1,"Power BI, Machine Learning, Python, Excel",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Python.,Data Analyst,0.4
+C0076,Candidate_76,MBA (HR),1,"Java, REST API, Spring Boot, AWS",LinkedIn Power BI,Finance Associate,Experienced in software engineer with focus on REST API.,Data Analyst,0.61
+C0077,Candidate_77,BCA,4,"Financial Modeling, Excel, Accounting, SAP",LinkedIn Power BI,Software Engineer,Experienced in finance with focus on Excel.,Data Analyst,0.48
+C0078,Candidate_78,B.E (ECE),2,"C++, Java, REST API, Spring Boot",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.62
+C0079,Candidate_79,B.Tech (CSE),3,"HRMS, Analytics, Recruitment, Excel",AWS Cloud Practitioner,Research Assistant,Experienced in hr analyst with focus on Excel.,Data Analyst,0.76
+C0080,Candidate_80,M.Tech (AI),6,"Statistics, SQL, Machine Learning, Power BI",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Python.,Data Analyst,0.34
+C0081,Candidate_81,MBA (HR),9,"SAP, Excel, Accounting, Financial Modeling",Udemy Python Bootcamp,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.95
+C0082,Candidate_82,MCA,8,"Data Analysis, SEO, Content Writing, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.32
+C0083,Candidate_83,M.Tech (AI),10,"Accounting, SAP, Excel, Financial Modeling",LinkedIn Power BI,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.62
+C0084,Candidate_84,BCA,4,"AWS, REST API, Spring Boot, C++",Google Data Analytics,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.58
+C0085,Candidate_85,M.Sc (Data Science),10,"SQL, Excel, Power BI, Statistics",Coursera Data Science,HR Executive,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.95
+C0086,Candidate_86,MCA,0,"SEO, Google Analytics, Content Writing, Data Analysis",Google Data Analytics,Research Assistant,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.9
+C0087,Candidate_87,B.Tech (CSE),10,"Financial Modeling, Excel, Accounting, SAP",None,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.73
+C0088,Candidate_88,B.Tech (CSE),3,"Excel, Communication, Analytics, HRMS",Udemy Python Bootcamp,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.32
+C0089,Candidate_89,M.Tech (AI),2,"Excel, Recruitment, HRMS, Communication",Google Data Analytics,Software Engineer,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.62
+C0090,Candidate_90,B.E (ECE),10,"REST API, Spring Boot, AWS, C++",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on REST API.,Data Analyst,0.98
+C0091,Candidate_91,M.Tech (AI),7,"Excel, Financial Modeling, Accounting, SAP",LinkedIn Power BI,Data Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.83
+C0092,Candidate_92,B.Com,5,"SAP, Accounting, Excel, Financial Modeling",LinkedIn Power BI,Finance Associate,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.9
+C0093,Candidate_93,BCA,8,"Content Writing, Google Analytics, Data Analysis, SEO",AWS Cloud Practitioner,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.98
+C0094,Candidate_94,M.Tech (AI),9,"Google Analytics, Data Analysis, SEO, Content Writing",Udemy Python Bootcamp,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0095,Candidate_95,B.Sc (IT),7,"SQL, Statistics, Excel, Python",LinkedIn Power BI,Research Assistant,Experienced in data analyst with focus on Power BI.,Data Analyst,0.37
+C0096,Candidate_96,BCA,0,"REST API, C++, Java, AWS",LinkedIn Power BI,HR Executive,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.73
+C0097,Candidate_97,B.Com,10,"Excel, Statistics, Power BI, SQL",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Power BI.,Data Analyst,0.9
+C0098,Candidate_98,B.Tech (CSE),9,"SQL, Excel, Machine Learning, Statistics",Google Data Analytics,Marketing Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.82
+C0099,Candidate_99,B.E (ECE),7,"Spring Boot, Java, REST API, C++",LinkedIn Power BI,Data Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.55
+C0001,Candidate_1,B.E (ECE),0,"Communication, Excel, Recruitment, HRMS",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Excel.,Data Analyst,0.36
+C0002,Candidate_2,B.Com,0,"Python, SQL, Statistics, Excel",None,Data Analyst,Experienced in data analyst with focus on Statistics.,Data Analyst,0.44
+C0003,Candidate_3,MCA,6,"REST API, Spring Boot, Java, AWS",Udemy Python Bootcamp,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.49
+C0004,Candidate_4,M.Tech (AI),5,"Python, Power BI, Machine Learning, SQL",LinkedIn Power BI,HR Executive,Experienced in data analyst with focus on Statistics.,Data Analyst,0.48
+C0005,Candidate_5,B.Tech (CSE),7,"Accounting, Excel, Financial Modeling, SAP",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.7
+C0006,Candidate_6,B.E (ECE),0,"Spring Boot, Java, REST API, AWS",Coursera Data Science,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.74
+C0007,Candidate_7,M.Sc (Data Science),2,"HRMS, Communication, Excel, Analytics",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.72
+C0008,Candidate_8,B.Sc (IT),8,"C++, REST API, AWS, Spring Boot",Udemy Python Bootcamp,Intern,Experienced in software engineer with focus on AWS.,Data Analyst,0.45
+C0009,Candidate_9,M.Sc (Data Science),0,"Java, Spring Boot, C++, REST API",Google Data Analytics,Software Engineer,Experienced in software engineer with focus on AWS.,Data Analyst,0.9
+C0010,Candidate_10,M.Sc (Data Science),3,"Data Analysis, Content Writing, Google Analytics, SEO",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.81
+C0011,Candidate_11,MCA,4,"Financial Modeling, SAP, Excel, Accounting",Microsoft Certified Data Scientist,Software Engineer,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.36
+C0012,Candidate_12,B.Tech (CSE),1,"C++, REST API, Spring Boot, Java",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.99
+C0013,Candidate_13,MCA,4,"Accounting, SAP, Financial Modeling, Excel",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.38
+C0014,Candidate_14,B.Com,2,"SEO, Content Writing, Google Analytics, Data Analysis",None,Data Analyst,Experienced in marketing with focus on Content Writing.,Data Analyst,0.88
+C0015,Candidate_15,MCA,9,"C++, Spring Boot, Java, REST API",None,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.31
+C0016,Candidate_16,M.Sc (Data Science),4,"Java, C++, Spring Boot, AWS",Google Data Analytics,Intern,Experienced in software engineer with focus on REST API.,Data Analyst,0.86
+C0017,Candidate_17,MCA,2,"REST API, C++, AWS, Spring Boot",Microsoft Certified Data Scientist,Finance Associate,Experienced in software engineer with focus on C++.,Data Analyst,0.79
+C0018,Candidate_18,B.Com,10,"Analytics, Excel, Recruitment, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0019,Candidate_19,MCA,3,"Excel, Accounting, SAP, Financial Modeling",Microsoft Certified Data Scientist,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.89
+C0020,Candidate_20,B.E (ECE),8,"Spring Boot, REST API, Java, AWS",Udemy Python Bootcamp,Finance Associate,Experienced in software engineer with focus on AWS.,Data Analyst,0.63
+C0021,Candidate_21,BCA,6,"Java, AWS, Spring Boot, C++",AWS Cloud Practitioner,Marketing Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.62
+C0022,Candidate_22,B.Tech (CSE),10,"Python, Power BI, Excel, Machine Learning",Microsoft Certified Data Scientist,Software Engineer,Experienced in data analyst with focus on SQL.,Data Analyst,0.67
+C0023,Candidate_23,B.Sc (IT),6,"Spring Boot, REST API, Java, AWS",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on AWS.,Data Analyst,0.37
+C0024,Candidate_24,MCA,0,"SQL, Machine Learning, Power BI, Statistics",Coursera Data Science,Software Engineer,Experienced in data analyst with focus on Power BI.,Data Analyst,0.92
+C0025,Candidate_25,B.Sc (IT),6,"Power BI, Excel, Machine Learning, SQL",Coursera Data Science,Intern,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.99
+C0026,Candidate_26,MCA,10,"Google Analytics, SEO, Data Analysis, Content Writing",Google Data Analytics,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.82
+C0027,Candidate_27,B.Tech (CSE),0,"Financial Modeling, SAP, Accounting, Excel",None,Data Analyst,Experienced in finance with focus on Excel.,Data Analyst,0.35
+C0028,Candidate_28,B.E (ECE),10,"REST API, Java, Spring Boot, AWS",None,Finance Associate,Experienced in software engineer with focus on Java.,Data Analyst,0.73
+C0029,Candidate_29,B.Com,10,"SAP, Excel, Accounting, Financial Modeling",Microsoft Certified Data Scientist,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.39
+C0030,Candidate_30,MBA (HR),7,"Recruitment, Excel, Communication, Analytics",Google Data Analytics,Finance Associate,Experienced in hr analyst with focus on Communication.,Data Analyst,0.65
+C0031,Candidate_31,B.Sc (IT),5,"SQL, Excel, Statistics, Python",Coursera Data Science,Research Assistant,Experienced in data analyst with focus on Statistics.,Data Analyst,0.79
+C0032,Candidate_32,MCA,0,"SAP, Financial Modeling, Accounting, Excel",AWS Cloud Practitioner,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.81
+C0033,Candidate_33,B.Sc (IT),4,"Excel, Communication, HRMS, Analytics",Microsoft Certified Data Scientist,Intern,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.65
+C0034,Candidate_34,MBA (HR),0,"Machine Learning, Power BI, Excel, Python",Google Data Analytics,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.74
+C0035,Candidate_35,MBA (HR),2,"Data Analysis, Content Writing, SEO, Google Analytics",Google Data Analytics,Intern,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.68
+C0036,Candidate_36,M.Sc (Data Science),9,"Excel, Financial Modeling, Accounting, SAP",AWS Cloud Practitioner,HR Executive,Experienced in finance with focus on Accounting.,Data Analyst,0.92
+C0037,Candidate_37,M.Tech (AI),10,"Java, Spring Boot, REST API, C++",None,Intern,Experienced in software engineer with focus on C++.,Data Analyst,0.94
+C0038,Candidate_38,M.Tech (AI),2,"REST API, Java, AWS, C++",LinkedIn Power BI,Marketing Analyst,Experienced in software engineer with focus on C++.,Data Analyst,0.48
+C0039,Candidate_39,B.E (ECE),6,"Power BI, SQL, Statistics, Machine Learning",AWS Cloud Practitioner,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.45
+C0040,Candidate_40,M.Tech (AI),6,"HRMS, Recruitment, Communication, Excel",Udemy Python Bootcamp,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.77
+C0041,Candidate_41,MCA,5,"Python, Excel, SQL, Statistics",AWS Cloud Practitioner,Data Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.71
+C0042,Candidate_42,M.Sc (Data Science),5,"SEO, Google Analytics, Data Analysis, Content Writing",Google Data Analytics,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.3
+C0043,Candidate_43,MCA,10,"Spring Boot, REST API, Java, C++",None,HR Executive,Experienced in software engineer with focus on Java.,Data Analyst,0.8
+C0044,Candidate_44,MBA (HR),8,"Analytics, HRMS, Communication, Excel",None,Software Engineer,Experienced in hr analyst with focus on Communication.,Data Analyst,0.59
+C0045,Candidate_45,B.Com,10,"AWS, Spring Boot, C++, Java",AWS Cloud Practitioner,HR Executive,Experienced in software engineer with focus on C++.,Data Analyst,0.6
+C0046,Candidate_46,M.Sc (Data Science),7,"Data Analysis, Content Writing, SEO, Google Analytics",LinkedIn Power BI,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.75
+C0047,Candidate_47,MBA (HR),8,"SAP, Accounting, Financial Modeling, Excel",Microsoft Certified Data Scientist,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.4
+C0048,Candidate_48,B.Tech (CSE),3,"SEO, Google Analytics, Content Writing, Data Analysis",Udemy Python Bootcamp,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.64
+C0049,Candidate_49,M.Tech (AI),2,"Python, Power BI, SQL, Machine Learning",LinkedIn Power BI,Intern,Experienced in data analyst with focus on Statistics.,Data Analyst,0.62
+C0050,Candidate_50,MCA,3,"Power BI, SQL, Machine Learning, Excel",None,Finance Associate,Experienced in data analyst with focus on Statistics.,Data Analyst,0.52
+C0051,Candidate_51,BCA,9,"Financial Modeling, SAP, Excel, Accounting",Udemy Python Bootcamp,Research Assistant,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.61
+C0052,Candidate_52,M.Tech (AI),10,"Excel, Analytics, HRMS, Recruitment",AWS Cloud Practitioner,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.79
+C0053,Candidate_53,M.Tech (AI),4,"HRMS, Recruitment, Analytics, Excel",Microsoft Certified Data Scientist,Marketing Analyst,Experienced in hr analyst with focus on Communication.,Data Analyst,0.79
+C0054,Candidate_54,B.E (ECE),6,"Content Writing, Data Analysis, Google Analytics, SEO",Google Data Analytics,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0055,Candidate_55,B.Tech (CSE),9,"Data Analysis, SEO, Google Analytics, Content Writing",LinkedIn Power BI,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.67
+C0056,Candidate_56,MCA,9,"REST API, C++, AWS, Spring Boot",Coursera Data Science,Data Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.53
+C0057,Candidate_57,B.Com,2,"Google Analytics, Content Writing, SEO, Data Analysis",None,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.36
+C0058,Candidate_58,B.Com,2,"Google Analytics, SEO, Data Analysis, Content Writing",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.53
+C0059,Candidate_59,B.Com,4,"Content Writing, SEO, Google Analytics, Data Analysis",Udemy Python Bootcamp,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.99
+C0060,Candidate_60,M.Sc (Data Science),3,"Machine Learning, Python, Statistics, Power BI",Microsoft Certified Data Scientist,Research Assistant,Experienced in data analyst with focus on Python.,Data Analyst,0.73
+C0061,Candidate_61,M.Tech (AI),2,"SEO, Content Writing, Data Analysis, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.42
+C0062,Candidate_62,B.E (ECE),2,"Recruitment, Excel, Communication, HRMS",Coursera Data Science,Intern,Experienced in hr analyst with focus on Communication.,Data Analyst,0.35
+C0063,Candidate_63,M.Tech (AI),1,"Excel, Recruitment, HRMS, Analytics",AWS Cloud Practitioner,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.76
+C0064,Candidate_64,B.E (ECE),8,"Recruitment, Analytics, Communication, Excel",Coursera Data Science,HR Executive,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.79
+C0065,Candidate_65,B.Com,2,"SAP, Financial Modeling, Excel, Accounting",Coursera Data Science,Research Assistant,Experienced in finance with focus on SAP.,Data Analyst,0.52
+C0066,Candidate_66,M.Tech (AI),1,"Analytics, Communication, Excel, HRMS",AWS Cloud Practitioner,Data Analyst,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.89
+C0067,Candidate_67,B.Sc (IT),7,"Spring Boot, AWS, C++, REST API",None,Intern,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.68
+C0068,Candidate_68,MCA,3,"SQL, Power BI, Statistics, Excel",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.63
+C0069,Candidate_69,BCA,7,"Python, Excel, SQL, Power BI",Udemy Python Bootcamp,Software Engineer,Experienced in data analyst with focus on Excel.,Data Analyst,0.76
+C0070,Candidate_70,M.Sc (Data Science),7,"SAP, Excel, Financial Modeling, Accounting",Udemy Python Bootcamp,Marketing Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.51
+C0071,Candidate_71,M.Tech (AI),1,"Spring Boot, Java, AWS, REST API",Microsoft Certified Data Scientist,Software Engineer,Experienced in software engineer with focus on REST API.,Data Analyst,0.49
+C0072,Candidate_72,MCA,9,"Recruitment, Communication, Analytics, Excel",AWS Cloud Practitioner,Software Engineer,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0073,Candidate_73,MCA,2,"Recruitment, Excel, HRMS, Communication",Udemy Python Bootcamp,Software Engineer,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.37
+C0074,Candidate_74,B.Tech (CSE),9,"Analytics, Excel, Communication, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.95
+C0075,Candidate_75,BCA,1,"Power BI, Machine Learning, Python, Excel",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Python.,Data Analyst,0.4
+C0076,Candidate_76,MBA (HR),1,"Java, REST API, Spring Boot, AWS",LinkedIn Power BI,Finance Associate,Experienced in software engineer with focus on REST API.,Data Analyst,0.61
+C0077,Candidate_77,BCA,4,"Financial Modeling, Excel, Accounting, SAP",LinkedIn Power BI,Software Engineer,Experienced in finance with focus on Excel.,Data Analyst,0.48
+C0078,Candidate_78,B.E (ECE),2,"C++, Java, REST API, Spring Boot",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.62
+C0079,Candidate_79,B.Tech (CSE),3,"HRMS, Analytics, Recruitment, Excel",AWS Cloud Practitioner,Research Assistant,Experienced in hr analyst with focus on Excel.,Data Analyst,0.76
+C0080,Candidate_80,M.Tech (AI),6,"Statistics, SQL, Machine Learning, Power BI",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Python.,Data Analyst,0.34
+C0081,Candidate_81,MBA (HR),9,"SAP, Excel, Accounting, Financial Modeling",Udemy Python Bootcamp,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.95
+C0082,Candidate_82,MCA,8,"Data Analysis, SEO, Content Writing, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.32
+C0083,Candidate_83,M.Tech (AI),10,"Accounting, SAP, Excel, Financial Modeling",LinkedIn Power BI,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.62
+C0084,Candidate_84,BCA,4,"AWS, REST API, Spring Boot, C++",Google Data Analytics,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.58
+C0085,Candidate_85,M.Sc (Data Science),10,"SQL, Excel, Power BI, Statistics",Coursera Data Science,HR Executive,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.95
+C0086,Candidate_86,MCA,0,"SEO, Google Analytics, Content Writing, Data Analysis",Google Data Analytics,Research Assistant,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.9
+C0087,Candidate_87,B.Tech (CSE),10,"Financial Modeling, Excel, Accounting, SAP",None,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.73
+C0088,Candidate_88,B.Tech (CSE),3,"Excel, Communication, Analytics, HRMS",Udemy Python Bootcamp,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.32
+C0089,Candidate_89,M.Tech (AI),2,"Excel, Recruitment, HRMS, Communication",Google Data Analytics,Software Engineer,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.62
+C0090,Candidate_90,B.E (ECE),10,"REST API, Spring Boot, AWS, C++",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on REST API.,Data Analyst,0.98
+C0091,Candidate_91,M.Tech (AI),7,"Excel, Financial Modeling, Accounting, SAP",LinkedIn Power BI,Data Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.83
+C0092,Candidate_92,B.Com,5,"SAP, Accounting, Excel, Financial Modeling",LinkedIn Power BI,Finance Associate,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.9
+C0093,Candidate_93,BCA,8,"Content Writing, Google Analytics, Data Analysis, SEO",AWS Cloud Practitioner,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.98
+C0094,Candidate_94,M.Tech (AI),9,"Google Analytics, Data Analysis, SEO, Content Writing",Udemy Python Bootcamp,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0095,Candidate_95,B.Sc (IT),7,"SQL, Statistics, Excel, Python",LinkedIn Power BI,Research Assistant,Experienced in data analyst with focus on Power BI.,Data Analyst,0.37
+C0096,Candidate_96,BCA,0,"REST API, C++, Java, AWS",LinkedIn Power BI,HR Executive,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.73
+C0097,Candidate_97,B.Com,10,"Excel, Statistics, Power BI, SQL",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Power BI.,Data Analyst,0.9
+C0098,Candidate_98,B.Tech (CSE),9,"SQL, Excel, Machine Learning, Statistics",Google Data Analytics,Marketing Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.82
+C0099,Candidate_99,B.E (ECE),7,"Spring Boot, Java, REST API, C++",LinkedIn Power BI,Data Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.55
+C0001,Candidate_1,B.E (ECE),0,"Communication, Excel, Recruitment, HRMS",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Excel.,Data Analyst,0.36
+C0002,Candidate_2,B.Com,0,"Python, SQL, Statistics, Excel",None,Data Analyst,Experienced in data analyst with focus on Statistics.,Data Analyst,0.44
+C0003,Candidate_3,MCA,6,"REST API, Spring Boot, Java, AWS",Udemy Python Bootcamp,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.49
+C0004,Candidate_4,M.Tech (AI),5,"Python, Power BI, Machine Learning, SQL",LinkedIn Power BI,HR Executive,Experienced in data analyst with focus on Statistics.,Data Analyst,0.48
+C0005,Candidate_5,B.Tech (CSE),7,"Accounting, Excel, Financial Modeling, SAP",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.7
+C0006,Candidate_6,B.E (ECE),0,"Spring Boot, Java, REST API, AWS",Coursera Data Science,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.74
+C0007,Candidate_7,M.Sc (Data Science),2,"HRMS, Communication, Excel, Analytics",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.72
+C0008,Candidate_8,B.Sc (IT),8,"C++, REST API, AWS, Spring Boot",Udemy Python Bootcamp,Intern,Experienced in software engineer with focus on AWS.,Data Analyst,0.45
+C0009,Candidate_9,M.Sc (Data Science),0,"Java, Spring Boot, C++, REST API",Google Data Analytics,Software Engineer,Experienced in software engineer with focus on AWS.,Data Analyst,0.9
+C0010,Candidate_10,M.Sc (Data Science),3,"Data Analysis, Content Writing, Google Analytics, SEO",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.81
+C0011,Candidate_11,MCA,4,"Financial Modeling, SAP, Excel, Accounting",Microsoft Certified Data Scientist,Software Engineer,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.36
+C0012,Candidate_12,B.Tech (CSE),1,"C++, REST API, Spring Boot, Java",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.99
+C0013,Candidate_13,MCA,4,"Accounting, SAP, Financial Modeling, Excel",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.38
+C0014,Candidate_14,B.Com,2,"SEO, Content Writing, Google Analytics, Data Analysis",None,Data Analyst,Experienced in marketing with focus on Content Writing.,Data Analyst,0.88
+C0015,Candidate_15,MCA,9,"C++, Spring Boot, Java, REST API",None,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.31
+C0016,Candidate_16,M.Sc (Data Science),4,"Java, C++, Spring Boot, AWS",Google Data Analytics,Intern,Experienced in software engineer with focus on REST API.,Data Analyst,0.86
+C0017,Candidate_17,MCA,2,"REST API, C++, AWS, Spring Boot",Microsoft Certified Data Scientist,Finance Associate,Experienced in software engineer with focus on C++.,Data Analyst,0.79
+C0018,Candidate_18,B.Com,10,"Analytics, Excel, Recruitment, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0019,Candidate_19,MCA,3,"Excel, Accounting, SAP, Financial Modeling",Microsoft Certified Data Scientist,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.89
+C0020,Candidate_20,B.E (ECE),8,"Spring Boot, REST API, Java, AWS",Udemy Python Bootcamp,Finance Associate,Experienced in software engineer with focus on AWS.,Data Analyst,0.63
+C0021,Candidate_21,BCA,6,"Java, AWS, Spring Boot, C++",AWS Cloud Practitioner,Marketing Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.62
+C0022,Candidate_22,B.Tech (CSE),10,"Python, Power BI, Excel, Machine Learning",Microsoft Certified Data Scientist,Software Engineer,Experienced in data analyst with focus on SQL.,Data Analyst,0.67
+C0023,Candidate_23,B.Sc (IT),6,"Spring Boot, REST API, Java, AWS",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on AWS.,Data Analyst,0.37
+C0024,Candidate_24,MCA,0,"SQL, Machine Learning, Power BI, Statistics",Coursera Data Science,Software Engineer,Experienced in data analyst with focus on Power BI.,Data Analyst,0.92
+C0025,Candidate_25,B.Sc (IT),6,"Power BI, Excel, Machine Learning, SQL",Coursera Data Science,Intern,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.99
+C0026,Candidate_26,MCA,10,"Google Analytics, SEO, Data Analysis, Content Writing",Google Data Analytics,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.82
+C0027,Candidate_27,B.Tech (CSE),0,"Financial Modeling, SAP, Accounting, Excel",None,Data Analyst,Experienced in finance with focus on Excel.,Data Analyst,0.35
+C0028,Candidate_28,B.E (ECE),10,"REST API, Java, Spring Boot, AWS",None,Finance Associate,Experienced in software engineer with focus on Java.,Data Analyst,0.73
+C0029,Candidate_29,B.Com,10,"SAP, Excel, Accounting, Financial Modeling",Microsoft Certified Data Scientist,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.39
+C0030,Candidate_30,MBA (HR),7,"Recruitment, Excel, Communication, Analytics",Google Data Analytics,Finance Associate,Experienced in hr analyst with focus on Communication.,Data Analyst,0.65
+C0031,Candidate_31,B.Sc (IT),5,"SQL, Excel, Statistics, Python",Coursera Data Science,Research Assistant,Experienced in data analyst with focus on Statistics.,Data Analyst,0.79
+C0032,Candidate_32,MCA,0,"SAP, Financial Modeling, Accounting, Excel",AWS Cloud Practitioner,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.81
+C0033,Candidate_33,B.Sc (IT),4,"Excel, Communication, HRMS, Analytics",Microsoft Certified Data Scientist,Intern,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.65
+C0034,Candidate_34,MBA (HR),0,"Machine Learning, Power BI, Excel, Python",Google Data Analytics,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.74
+C0035,Candidate_35,MBA (HR),2,"Data Analysis, Content Writing, SEO, Google Analytics",Google Data Analytics,Intern,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.68
+C0036,Candidate_36,M.Sc (Data Science),9,"Excel, Financial Modeling, Accounting, SAP",AWS Cloud Practitioner,HR Executive,Experienced in finance with focus on Accounting.,Data Analyst,0.92
+C0037,Candidate_37,M.Tech (AI),10,"Java, Spring Boot, REST API, C++",None,Intern,Experienced in software engineer with focus on C++.,Data Analyst,0.94
+C0038,Candidate_38,M.Tech (AI),2,"REST API, Java, AWS, C++",LinkedIn Power BI,Marketing Analyst,Experienced in software engineer with focus on C++.,Data Analyst,0.48
+C0039,Candidate_39,B.E (ECE),6,"Power BI, SQL, Statistics, Machine Learning",AWS Cloud Practitioner,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.45
+C0040,Candidate_40,M.Tech (AI),6,"HRMS, Recruitment, Communication, Excel",Udemy Python Bootcamp,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.77
+C0041,Candidate_41,MCA,5,"Python, Excel, SQL, Statistics",AWS Cloud Practitioner,Data Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.71
+C0042,Candidate_42,M.Sc (Data Science),5,"SEO, Google Analytics, Data Analysis, Content Writing",Google Data Analytics,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.3
+C0043,Candidate_43,MCA,10,"Spring Boot, REST API, Java, C++",None,HR Executive,Experienced in software engineer with focus on Java.,Data Analyst,0.8
+C0044,Candidate_44,MBA (HR),8,"Analytics, HRMS, Communication, Excel",None,Software Engineer,Experienced in hr analyst with focus on Communication.,Data Analyst,0.59
+C0045,Candidate_45,B.Com,10,"AWS, Spring Boot, C++, Java",AWS Cloud Practitioner,HR Executive,Experienced in software engineer with focus on C++.,Data Analyst,0.6
+C0046,Candidate_46,M.Sc (Data Science),7,"Data Analysis, Content Writing, SEO, Google Analytics",LinkedIn Power BI,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.75
+C0047,Candidate_47,MBA (HR),8,"SAP, Accounting, Financial Modeling, Excel",Microsoft Certified Data Scientist,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.4
+C0048,Candidate_48,B.Tech (CSE),3,"SEO, Google Analytics, Content Writing, Data Analysis",Udemy Python Bootcamp,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.64
+C0049,Candidate_49,M.Tech (AI),2,"Python, Power BI, SQL, Machine Learning",LinkedIn Power BI,Intern,Experienced in data analyst with focus on Statistics.,Data Analyst,0.62
+C0050,Candidate_50,MCA,3,"Power BI, SQL, Machine Learning, Excel",None,Finance Associate,Experienced in data analyst with focus on Statistics.,Data Analyst,0.52
+C0051,Candidate_51,BCA,9,"Financial Modeling, SAP, Excel, Accounting",Udemy Python Bootcamp,Research Assistant,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.61
+C0052,Candidate_52,M.Tech (AI),10,"Excel, Analytics, HRMS, Recruitment",AWS Cloud Practitioner,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.79
+C0053,Candidate_53,M.Tech (AI),4,"HRMS, Recruitment, Analytics, Excel",Microsoft Certified Data Scientist,Marketing Analyst,Experienced in hr analyst with focus on Communication.,Data Analyst,0.79
+C0054,Candidate_54,B.E (ECE),6,"Content Writing, Data Analysis, Google Analytics, SEO",Google Data Analytics,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0055,Candidate_55,B.Tech (CSE),9,"Data Analysis, SEO, Google Analytics, Content Writing",LinkedIn Power BI,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.67
+C0056,Candidate_56,MCA,9,"REST API, C++, AWS, Spring Boot",Coursera Data Science,Data Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.53
+C0057,Candidate_57,B.Com,2,"Google Analytics, Content Writing, SEO, Data Analysis",None,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.36
+C0058,Candidate_58,B.Com,2,"Google Analytics, SEO, Data Analysis, Content Writing",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.53
+C0059,Candidate_59,B.Com,4,"Content Writing, SEO, Google Analytics, Data Analysis",Udemy Python Bootcamp,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.99
+C0060,Candidate_60,M.Sc (Data Science),3,"Machine Learning, Python, Statistics, Power BI",Microsoft Certified Data Scientist,Research Assistant,Experienced in data analyst with focus on Python.,Data Analyst,0.73
+C0061,Candidate_61,M.Tech (AI),2,"SEO, Content Writing, Data Analysis, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.42
+C0062,Candidate_62,B.E (ECE),2,"Recruitment, Excel, Communication, HRMS",Coursera Data Science,Intern,Experienced in hr analyst with focus on Communication.,Data Analyst,0.35
+C0063,Candidate_63,M.Tech (AI),1,"Excel, Recruitment, HRMS, Analytics",AWS Cloud Practitioner,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.76
+C0064,Candidate_64,B.E (ECE),8,"Recruitment, Analytics, Communication, Excel",Coursera Data Science,HR Executive,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.79
+C0065,Candidate_65,B.Com,2,"SAP, Financial Modeling, Excel, Accounting",Coursera Data Science,Research Assistant,Experienced in finance with focus on SAP.,Data Analyst,0.52
+C0066,Candidate_66,M.Tech (AI),1,"Analytics, Communication, Excel, HRMS",AWS Cloud Practitioner,Data Analyst,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.89
+C0067,Candidate_67,B.Sc (IT),7,"Spring Boot, AWS, C++, REST API",None,Intern,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.68
+C0068,Candidate_68,MCA,3,"SQL, Power BI, Statistics, Excel",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.63
+C0069,Candidate_69,BCA,7,"Python, Excel, SQL, Power BI",Udemy Python Bootcamp,Software Engineer,Experienced in data analyst with focus on Excel.,Data Analyst,0.76
+C0070,Candidate_70,M.Sc (Data Science),7,"SAP, Excel, Financial Modeling, Accounting",Udemy Python Bootcamp,Marketing Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.51
+C0071,Candidate_71,M.Tech (AI),1,"Spring Boot, Java, AWS, REST API",Microsoft Certified Data Scientist,Software Engineer,Experienced in software engineer with focus on REST API.,Data Analyst,0.49
+C0072,Candidate_72,MCA,9,"Recruitment, Communication, Analytics, Excel",AWS Cloud Practitioner,Software Engineer,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0073,Candidate_73,MCA,2,"Recruitment, Excel, HRMS, Communication",Udemy Python Bootcamp,Software Engineer,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.37
+C0074,Candidate_74,B.Tech (CSE),9,"Analytics, Excel, Communication, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.95
+C0075,Candidate_75,BCA,1,"Power BI, Machine Learning, Python, Excel",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Python.,Data Analyst,0.4
+C0076,Candidate_76,MBA (HR),1,"Java, REST API, Spring Boot, AWS",LinkedIn Power BI,Finance Associate,Experienced in software engineer with focus on REST API.,Data Analyst,0.61
+C0077,Candidate_77,BCA,4,"Financial Modeling, Excel, Accounting, SAP",LinkedIn Power BI,Software Engineer,Experienced in finance with focus on Excel.,Data Analyst,0.48
+C0078,Candidate_78,B.E (ECE),2,"C++, Java, REST API, Spring Boot",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.62
+C0079,Candidate_79,B.Tech (CSE),3,"HRMS, Analytics, Recruitment, Excel",AWS Cloud Practitioner,Research Assistant,Experienced in hr analyst with focus on Excel.,Data Analyst,0.76
+C0080,Candidate_80,M.Tech (AI),6,"Statistics, SQL, Machine Learning, Power BI",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Python.,Data Analyst,0.34
+C0081,Candidate_81,MBA (HR),9,"SAP, Excel, Accounting, Financial Modeling",Udemy Python Bootcamp,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.95
+C0082,Candidate_82,MCA,8,"Data Analysis, SEO, Content Writing, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.32
+C0083,Candidate_83,M.Tech (AI),10,"Accounting, SAP, Excel, Financial Modeling",LinkedIn Power BI,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.62
+C0084,Candidate_84,BCA,4,"AWS, REST API, Spring Boot, C++",Google Data Analytics,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.58
+C0085,Candidate_85,M.Sc (Data Science),10,"SQL, Excel, Power BI, Statistics",Coursera Data Science,HR Executive,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.95
+C0086,Candidate_86,MCA,0,"SEO, Google Analytics, Content Writing, Data Analysis",Google Data Analytics,Research Assistant,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.9
+C0087,Candidate_87,B.Tech (CSE),10,"Financial Modeling, Excel, Accounting, SAP",None,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.73
+C0088,Candidate_88,B.Tech (CSE),3,"Excel, Communication, Analytics, HRMS",Udemy Python Bootcamp,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.32
+C0089,Candidate_89,M.Tech (AI),2,"Excel, Recruitment, HRMS, Communication",Google Data Analytics,Software Engineer,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.62
+C0090,Candidate_90,B.E (ECE),10,"REST API, Spring Boot, AWS, C++",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on REST API.,Data Analyst,0.98
+C0091,Candidate_91,M.Tech (AI),7,"Excel, Financial Modeling, Accounting, SAP",LinkedIn Power BI,Data Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.83
+C0092,Candidate_92,B.Com,5,"SAP, Accounting, Excel, Financial Modeling",LinkedIn Power BI,Finance Associate,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.9
+C0093,Candidate_93,BCA,8,"Content Writing, Google Analytics, Data Analysis, SEO",AWS Cloud Practitioner,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.98
+C0094,Candidate_94,M.Tech (AI),9,"Google Analytics, Data Analysis, SEO, Content Writing",Udemy Python Bootcamp,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0095,Candidate_95,B.Sc (IT),7,"SQL, Statistics, Excel, Python",LinkedIn Power BI,Research Assistant,Experienced in data analyst with focus on Power BI.,Data Analyst,0.37
+C0096,Candidate_96,BCA,0,"REST API, C++, Java, AWS",LinkedIn Power BI,HR Executive,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.73
+C0097,Candidate_97,B.Com,10,"Excel, Statistics, Power BI, SQL",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Power BI.,Data Analyst,0.9
+C0098,Candidate_98,B.Tech (CSE),9,"SQL, Excel, Machine Learning, Statistics",Google Data Analytics,Marketing Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.82
+C0099,Candidate_99,B.E (ECE),7,"Spring Boot, Java, REST API, C++",LinkedIn Power BI,Data Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.55
+C0001,Candidate_1,B.E (ECE),0,"Communication, Excel, Recruitment, HRMS",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Excel.,Data Analyst,0.36
+C0002,Candidate_2,B.Com,0,"Python, SQL, Statistics, Excel",None,Data Analyst,Experienced in data analyst with focus on Statistics.,Data Analyst,0.44
+C0003,Candidate_3,MCA,6,"REST API, Spring Boot, Java, AWS",Udemy Python Bootcamp,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.49
+C0004,Candidate_4,M.Tech (AI),5,"Python, Power BI, Machine Learning, SQL",LinkedIn Power BI,HR Executive,Experienced in data analyst with focus on Statistics.,Data Analyst,0.48
+C0005,Candidate_5,B.Tech (CSE),7,"Accounting, Excel, Financial Modeling, SAP",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.7
+C0006,Candidate_6,B.E (ECE),0,"Spring Boot, Java, REST API, AWS",Coursera Data Science,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.74
+C0007,Candidate_7,M.Sc (Data Science),2,"HRMS, Communication, Excel, Analytics",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.72
+C0008,Candidate_8,B.Sc (IT),8,"C++, REST API, AWS, Spring Boot",Udemy Python Bootcamp,Intern,Experienced in software engineer with focus on AWS.,Data Analyst,0.45
+C0009,Candidate_9,M.Sc (Data Science),0,"Java, Spring Boot, C++, REST API",Google Data Analytics,Software Engineer,Experienced in software engineer with focus on AWS.,Data Analyst,0.9
+C0010,Candidate_10,M.Sc (Data Science),3,"Data Analysis, Content Writing, Google Analytics, SEO",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.81
+C0011,Candidate_11,MCA,4,"Financial Modeling, SAP, Excel, Accounting",Microsoft Certified Data Scientist,Software Engineer,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.36
+C0012,Candidate_12,B.Tech (CSE),1,"C++, REST API, Spring Boot, Java",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.99
+C0013,Candidate_13,MCA,4,"Accounting, SAP, Financial Modeling, Excel",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.38
+C0014,Candidate_14,B.Com,2,"SEO, Content Writing, Google Analytics, Data Analysis",None,Data Analyst,Experienced in marketing with focus on Content Writing.,Data Analyst,0.88
+C0015,Candidate_15,MCA,9,"C++, Spring Boot, Java, REST API",None,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.31
+C0016,Candidate_16,M.Sc (Data Science),4,"Java, C++, Spring Boot, AWS",Google Data Analytics,Intern,Experienced in software engineer with focus on REST API.,Data Analyst,0.86
+C0017,Candidate_17,MCA,2,"REST API, C++, AWS, Spring Boot",Microsoft Certified Data Scientist,Finance Associate,Experienced in software engineer with focus on C++.,Data Analyst,0.79
+C0018,Candidate_18,B.Com,10,"Analytics, Excel, Recruitment, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0019,Candidate_19,MCA,3,"Excel, Accounting, SAP, Financial Modeling",Microsoft Certified Data Scientist,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.89
+C0020,Candidate_20,B.E (ECE),8,"Spring Boot, REST API, Java, AWS",Udemy Python Bootcamp,Finance Associate,Experienced in software engineer with focus on AWS.,Data Analyst,0.63
+C0021,Candidate_21,BCA,6,"Java, AWS, Spring Boot, C++",AWS Cloud Practitioner,Marketing Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.62
+C0022,Candidate_22,B.Tech (CSE),10,"Python, Power BI, Excel, Machine Learning",Microsoft Certified Data Scientist,Software Engineer,Experienced in data analyst with focus on SQL.,Data Analyst,0.67
+C0023,Candidate_23,B.Sc (IT),6,"Spring Boot, REST API, Java, AWS",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on AWS.,Data Analyst,0.37
+C0024,Candidate_24,MCA,0,"SQL, Machine Learning, Power BI, Statistics",Coursera Data Science,Software Engineer,Experienced in data analyst with focus on Power BI.,Data Analyst,0.92
+C0025,Candidate_25,B.Sc (IT),6,"Power BI, Excel, Machine Learning, SQL",Coursera Data Science,Intern,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.99
+C0026,Candidate_26,MCA,10,"Google Analytics, SEO, Data Analysis, Content Writing",Google Data Analytics,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.82
+C0027,Candidate_27,B.Tech (CSE),0,"Financial Modeling, SAP, Accounting, Excel",None,Data Analyst,Experienced in finance with focus on Excel.,Data Analyst,0.35
+C0028,Candidate_28,B.E (ECE),10,"REST API, Java, Spring Boot, AWS",None,Finance Associate,Experienced in software engineer with focus on Java.,Data Analyst,0.73
+C0029,Candidate_29,B.Com,10,"SAP, Excel, Accounting, Financial Modeling",Microsoft Certified Data Scientist,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.39
+C0030,Candidate_30,MBA (HR),7,"Recruitment, Excel, Communication, Analytics",Google Data Analytics,Finance Associate,Experienced in hr analyst with focus on Communication.,Data Analyst,0.65
+C0031,Candidate_31,B.Sc (IT),5,"SQL, Excel, Statistics, Python",Coursera Data Science,Research Assistant,Experienced in data analyst with focus on Statistics.,Data Analyst,0.79
+C0032,Candidate_32,MCA,0,"SAP, Financial Modeling, Accounting, Excel",AWS Cloud Practitioner,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.81
+C0033,Candidate_33,B.Sc (IT),4,"Excel, Communication, HRMS, Analytics",Microsoft Certified Data Scientist,Intern,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.65
+C0034,Candidate_34,MBA (HR),0,"Machine Learning, Power BI, Excel, Python",Google Data Analytics,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.74
+C0035,Candidate_35,MBA (HR),2,"Data Analysis, Content Writing, SEO, Google Analytics",Google Data Analytics,Intern,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.68
+C0036,Candidate_36,M.Sc (Data Science),9,"Excel, Financial Modeling, Accounting, SAP",AWS Cloud Practitioner,HR Executive,Experienced in finance with focus on Accounting.,Data Analyst,0.92
+C0037,Candidate_37,M.Tech (AI),10,"Java, Spring Boot, REST API, C++",None,Intern,Experienced in software engineer with focus on C++.,Data Analyst,0.94
+C0038,Candidate_38,M.Tech (AI),2,"REST API, Java, AWS, C++",LinkedIn Power BI,Marketing Analyst,Experienced in software engineer with focus on C++.,Data Analyst,0.48
+C0039,Candidate_39,B.E (ECE),6,"Power BI, SQL, Statistics, Machine Learning",AWS Cloud Practitioner,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.45
+C0040,Candidate_40,M.Tech (AI),6,"HRMS, Recruitment, Communication, Excel",Udemy Python Bootcamp,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.77
+C0041,Candidate_41,MCA,5,"Python, Excel, SQL, Statistics",AWS Cloud Practitioner,Data Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.71
+C0042,Candidate_42,M.Sc (Data Science),5,"SEO, Google Analytics, Data Analysis, Content Writing",Google Data Analytics,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.3
+C0043,Candidate_43,MCA,10,"Spring Boot, REST API, Java, C++",None,HR Executive,Experienced in software engineer with focus on Java.,Data Analyst,0.8
+C0044,Candidate_44,MBA (HR),8,"Analytics, HRMS, Communication, Excel",None,Software Engineer,Experienced in hr analyst with focus on Communication.,Data Analyst,0.59
+C0045,Candidate_45,B.Com,10,"AWS, Spring Boot, C++, Java",AWS Cloud Practitioner,HR Executive,Experienced in software engineer with focus on C++.,Data Analyst,0.6
+C0046,Candidate_46,M.Sc (Data Science),7,"Data Analysis, Content Writing, SEO, Google Analytics",LinkedIn Power BI,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.75
+C0047,Candidate_47,MBA (HR),8,"SAP, Accounting, Financial Modeling, Excel",Microsoft Certified Data Scientist,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.4
+C0048,Candidate_48,B.Tech (CSE),3,"SEO, Google Analytics, Content Writing, Data Analysis",Udemy Python Bootcamp,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.64
+C0049,Candidate_49,M.Tech (AI),2,"Python, Power BI, SQL, Machine Learning",LinkedIn Power BI,Intern,Experienced in data analyst with focus on Statistics.,Data Analyst,0.62
+C0050,Candidate_50,MCA,3,"Power BI, SQL, Machine Learning, Excel",None,Finance Associate,Experienced in data analyst with focus on Statistics.,Data Analyst,0.52
+C0051,Candidate_51,BCA,9,"Financial Modeling, SAP, Excel, Accounting",Udemy Python Bootcamp,Research Assistant,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.61
+C0052,Candidate_52,M.Tech (AI),10,"Excel, Analytics, HRMS, Recruitment",AWS Cloud Practitioner,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.79
+C0053,Candidate_53,M.Tech (AI),4,"HRMS, Recruitment, Analytics, Excel",Microsoft Certified Data Scientist,Marketing Analyst,Experienced in hr analyst with focus on Communication.,Data Analyst,0.79
+C0054,Candidate_54,B.E (ECE),6,"Content Writing, Data Analysis, Google Analytics, SEO",Google Data Analytics,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0055,Candidate_55,B.Tech (CSE),9,"Data Analysis, SEO, Google Analytics, Content Writing",LinkedIn Power BI,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.67
+C0056,Candidate_56,MCA,9,"REST API, C++, AWS, Spring Boot",Coursera Data Science,Data Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.53
+C0057,Candidate_57,B.Com,2,"Google Analytics, Content Writing, SEO, Data Analysis",None,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.36
+C0058,Candidate_58,B.Com,2,"Google Analytics, SEO, Data Analysis, Content Writing",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.53
+C0059,Candidate_59,B.Com,4,"Content Writing, SEO, Google Analytics, Data Analysis",Udemy Python Bootcamp,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.99
+C0060,Candidate_60,M.Sc (Data Science),3,"Machine Learning, Python, Statistics, Power BI",Microsoft Certified Data Scientist,Research Assistant,Experienced in data analyst with focus on Python.,Data Analyst,0.73
+C0061,Candidate_61,M.Tech (AI),2,"SEO, Content Writing, Data Analysis, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.42
+C0062,Candidate_62,B.E (ECE),2,"Recruitment, Excel, Communication, HRMS",Coursera Data Science,Intern,Experienced in hr analyst with focus on Communication.,Data Analyst,0.35
+C0063,Candidate_63,M.Tech (AI),1,"Excel, Recruitment, HRMS, Analytics",AWS Cloud Practitioner,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.76
+C0064,Candidate_64,B.E (ECE),8,"Recruitment, Analytics, Communication, Excel",Coursera Data Science,HR Executive,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.79
+C0065,Candidate_65,B.Com,2,"SAP, Financial Modeling, Excel, Accounting",Coursera Data Science,Research Assistant,Experienced in finance with focus on SAP.,Data Analyst,0.52
+C0066,Candidate_66,M.Tech (AI),1,"Analytics, Communication, Excel, HRMS",AWS Cloud Practitioner,Data Analyst,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.89
+C0067,Candidate_67,B.Sc (IT),7,"Spring Boot, AWS, C++, REST API",None,Intern,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.68
+C0068,Candidate_68,MCA,3,"SQL, Power BI, Statistics, Excel",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.63
+C0069,Candidate_69,BCA,7,"Python, Excel, SQL, Power BI",Udemy Python Bootcamp,Software Engineer,Experienced in data analyst with focus on Excel.,Data Analyst,0.76
+C0070,Candidate_70,M.Sc (Data Science),7,"SAP, Excel, Financial Modeling, Accounting",Udemy Python Bootcamp,Marketing Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.51
+C0071,Candidate_71,M.Tech (AI),1,"Spring Boot, Java, AWS, REST API",Microsoft Certified Data Scientist,Software Engineer,Experienced in software engineer with focus on REST API.,Data Analyst,0.49
+C0072,Candidate_72,MCA,9,"Recruitment, Communication, Analytics, Excel",AWS Cloud Practitioner,Software Engineer,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0073,Candidate_73,MCA,2,"Recruitment, Excel, HRMS, Communication",Udemy Python Bootcamp,Software Engineer,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.37
+C0074,Candidate_74,B.Tech (CSE),9,"Analytics, Excel, Communication, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.95
+C0075,Candidate_75,BCA,1,"Power BI, Machine Learning, Python, Excel",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Python.,Data Analyst,0.4
+C0076,Candidate_76,MBA (HR),1,"Java, REST API, Spring Boot, AWS",LinkedIn Power BI,Finance Associate,Experienced in software engineer with focus on REST API.,Data Analyst,0.61
+C0077,Candidate_77,BCA,4,"Financial Modeling, Excel, Accounting, SAP",LinkedIn Power BI,Software Engineer,Experienced in finance with focus on Excel.,Data Analyst,0.48
+C0078,Candidate_78,B.E (ECE),2,"C++, Java, REST API, Spring Boot",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.62
+C0079,Candidate_79,B.Tech (CSE),3,"HRMS, Analytics, Recruitment, Excel",AWS Cloud Practitioner,Research Assistant,Experienced in hr analyst with focus on Excel.,Data Analyst,0.76
+C0080,Candidate_80,M.Tech (AI),6,"Statistics, SQL, Machine Learning, Power BI",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Python.,Data Analyst,0.34
+C0081,Candidate_81,MBA (HR),9,"SAP, Excel, Accounting, Financial Modeling",Udemy Python Bootcamp,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.95
+C0082,Candidate_82,MCA,8,"Data Analysis, SEO, Content Writing, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.32
+C0083,Candidate_83,M.Tech (AI),10,"Accounting, SAP, Excel, Financial Modeling",LinkedIn Power BI,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.62
+C0084,Candidate_84,BCA,4,"AWS, REST API, Spring Boot, C++",Google Data Analytics,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.58
+C0085,Candidate_85,M.Sc (Data Science),10,"SQL, Excel, Power BI, Statistics",Coursera Data Science,HR Executive,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.95
+C0086,Candidate_86,MCA,0,"SEO, Google Analytics, Content Writing, Data Analysis",Google Data Analytics,Research Assistant,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.9
+C0087,Candidate_87,B.Tech (CSE),10,"Financial Modeling, Excel, Accounting, SAP",None,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.73
+C0088,Candidate_88,B.Tech (CSE),3,"Excel, Communication, Analytics, HRMS",Udemy Python Bootcamp,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.32
+C0089,Candidate_89,M.Tech (AI),2,"Excel, Recruitment, HRMS, Communication",Google Data Analytics,Software Engineer,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.62
+C0090,Candidate_90,B.E (ECE),10,"REST API, Spring Boot, AWS, C++",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on REST API.,Data Analyst,0.98
+C0091,Candidate_91,M.Tech (AI),7,"Excel, Financial Modeling, Accounting, SAP",LinkedIn Power BI,Data Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.83
+C0092,Candidate_92,B.Com,5,"SAP, Accounting, Excel, Financial Modeling",LinkedIn Power BI,Finance Associate,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.9
+C0093,Candidate_93,BCA,8,"Content Writing, Google Analytics, Data Analysis, SEO",AWS Cloud Practitioner,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.98
+C0094,Candidate_94,M.Tech (AI),9,"Google Analytics, Data Analysis, SEO, Content Writing",Udemy Python Bootcamp,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0095,Candidate_95,B.Sc (IT),7,"SQL, Statistics, Excel, Python",LinkedIn Power BI,Research Assistant,Experienced in data analyst with focus on Power BI.,Data Analyst,0.37
+C0096,Candidate_96,BCA,0,"REST API, C++, Java, AWS",LinkedIn Power BI,HR Executive,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.73
+C0097,Candidate_97,B.Com,10,"Excel, Statistics, Power BI, SQL",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Power BI.,Data Analyst,0.9
+C0098,Candidate_98,B.Tech (CSE),9,"SQL, Excel, Machine Learning, Statistics",Google Data Analytics,Marketing Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.82
+C0099,Candidate_99,B.E (ECE),7,"Spring Boot, Java, REST API, C++",LinkedIn Power BI,Data Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.55
+C0001,Candidate_1,B.E (ECE),0,"Communication, Excel, Recruitment, HRMS",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Excel.,Data Analyst,0.36
+C0002,Candidate_2,B.Com,0,"Python, SQL, Statistics, Excel",None,Data Analyst,Experienced in data analyst with focus on Statistics.,Data Analyst,0.44
+C0003,Candidate_3,MCA,6,"REST API, Spring Boot, Java, AWS",Udemy Python Bootcamp,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.49
+C0004,Candidate_4,M.Tech (AI),5,"Python, Power BI, Machine Learning, SQL",LinkedIn Power BI,HR Executive,Experienced in data analyst with focus on Statistics.,Data Analyst,0.48
+C0005,Candidate_5,B.Tech (CSE),7,"Accounting, Excel, Financial Modeling, SAP",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.7
+C0006,Candidate_6,B.E (ECE),0,"Spring Boot, Java, REST API, AWS",Coursera Data Science,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.74
+C0007,Candidate_7,M.Sc (Data Science),2,"HRMS, Communication, Excel, Analytics",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.72
+C0008,Candidate_8,B.Sc (IT),8,"C++, REST API, AWS, Spring Boot",Udemy Python Bootcamp,Intern,Experienced in software engineer with focus on AWS.,Data Analyst,0.45
+C0009,Candidate_9,M.Sc (Data Science),0,"Java, Spring Boot, C++, REST API",Google Data Analytics,Software Engineer,Experienced in software engineer with focus on AWS.,Data Analyst,0.9
+C0010,Candidate_10,M.Sc (Data Science),3,"Data Analysis, Content Writing, Google Analytics, SEO",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.81
+C0011,Candidate_11,MCA,4,"Financial Modeling, SAP, Excel, Accounting",Microsoft Certified Data Scientist,Software Engineer,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.36
+C0012,Candidate_12,B.Tech (CSE),1,"C++, REST API, Spring Boot, Java",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.99
+C0013,Candidate_13,MCA,4,"Accounting, SAP, Financial Modeling, Excel",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.38
+C0014,Candidate_14,B.Com,2,"SEO, Content Writing, Google Analytics, Data Analysis",None,Data Analyst,Experienced in marketing with focus on Content Writing.,Data Analyst,0.88
+C0015,Candidate_15,MCA,9,"C++, Spring Boot, Java, REST API",None,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.31
+C0016,Candidate_16,M.Sc (Data Science),4,"Java, C++, Spring Boot, AWS",Google Data Analytics,Intern,Experienced in software engineer with focus on REST API.,Data Analyst,0.86
+C0017,Candidate_17,MCA,2,"REST API, C++, AWS, Spring Boot",Microsoft Certified Data Scientist,Finance Associate,Experienced in software engineer with focus on C++.,Data Analyst,0.79
+C0018,Candidate_18,B.Com,10,"Analytics, Excel, Recruitment, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0019,Candidate_19,MCA,3,"Excel, Accounting, SAP, Financial Modeling",Microsoft Certified Data Scientist,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.89
+C0020,Candidate_20,B.E (ECE),8,"Spring Boot, REST API, Java, AWS",Udemy Python Bootcamp,Finance Associate,Experienced in software engineer with focus on AWS.,Data Analyst,0.63
+C0021,Candidate_21,BCA,6,"Java, AWS, Spring Boot, C++",AWS Cloud Practitioner,Marketing Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.62
+C0022,Candidate_22,B.Tech (CSE),10,"Python, Power BI, Excel, Machine Learning",Microsoft Certified Data Scientist,Software Engineer,Experienced in data analyst with focus on SQL.,Data Analyst,0.67
+C0023,Candidate_23,B.Sc (IT),6,"Spring Boot, REST API, Java, AWS",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on AWS.,Data Analyst,0.37
+C0024,Candidate_24,MCA,0,"SQL, Machine Learning, Power BI, Statistics",Coursera Data Science,Software Engineer,Experienced in data analyst with focus on Power BI.,Data Analyst,0.92
+C0025,Candidate_25,B.Sc (IT),6,"Power BI, Excel, Machine Learning, SQL",Coursera Data Science,Intern,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.99
+C0026,Candidate_26,MCA,10,"Google Analytics, SEO, Data Analysis, Content Writing",Google Data Analytics,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.82
+C0027,Candidate_27,B.Tech (CSE),0,"Financial Modeling, SAP, Accounting, Excel",None,Data Analyst,Experienced in finance with focus on Excel.,Data Analyst,0.35
+C0028,Candidate_28,B.E (ECE),10,"REST API, Java, Spring Boot, AWS",None,Finance Associate,Experienced in software engineer with focus on Java.,Data Analyst,0.73
+C0029,Candidate_29,B.Com,10,"SAP, Excel, Accounting, Financial Modeling",Microsoft Certified Data Scientist,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.39
+C0030,Candidate_30,MBA (HR),7,"Recruitment, Excel, Communication, Analytics",Google Data Analytics,Finance Associate,Experienced in hr analyst with focus on Communication.,Data Analyst,0.65
+C0031,Candidate_31,B.Sc (IT),5,"SQL, Excel, Statistics, Python",Coursera Data Science,Research Assistant,Experienced in data analyst with focus on Statistics.,Data Analyst,0.79
+C0032,Candidate_32,MCA,0,"SAP, Financial Modeling, Accounting, Excel",AWS Cloud Practitioner,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.81
+C0033,Candidate_33,B.Sc (IT),4,"Excel, Communication, HRMS, Analytics",Microsoft Certified Data Scientist,Intern,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.65
+C0034,Candidate_34,MBA (HR),0,"Machine Learning, Power BI, Excel, Python",Google Data Analytics,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.74
+C0035,Candidate_35,MBA (HR),2,"Data Analysis, Content Writing, SEO, Google Analytics",Google Data Analytics,Intern,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.68
+C0036,Candidate_36,M.Sc (Data Science),9,"Excel, Financial Modeling, Accounting, SAP",AWS Cloud Practitioner,HR Executive,Experienced in finance with focus on Accounting.,Data Analyst,0.92
+C0037,Candidate_37,M.Tech (AI),10,"Java, Spring Boot, REST API, C++",None,Intern,Experienced in software engineer with focus on C++.,Data Analyst,0.94
+C0038,Candidate_38,M.Tech (AI),2,"REST API, Java, AWS, C++",LinkedIn Power BI,Marketing Analyst,Experienced in software engineer with focus on C++.,Data Analyst,0.48
+C0039,Candidate_39,B.E (ECE),6,"Power BI, SQL, Statistics, Machine Learning",AWS Cloud Practitioner,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.45
+C0040,Candidate_40,M.Tech (AI),6,"HRMS, Recruitment, Communication, Excel",Udemy Python Bootcamp,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.77
+C0041,Candidate_41,MCA,5,"Python, Excel, SQL, Statistics",AWS Cloud Practitioner,Data Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.71
+C0042,Candidate_42,M.Sc (Data Science),5,"SEO, Google Analytics, Data Analysis, Content Writing",Google Data Analytics,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.3
+C0043,Candidate_43,MCA,10,"Spring Boot, REST API, Java, C++",None,HR Executive,Experienced in software engineer with focus on Java.,Data Analyst,0.8
+C0044,Candidate_44,MBA (HR),8,"Analytics, HRMS, Communication, Excel",None,Software Engineer,Experienced in hr analyst with focus on Communication.,Data Analyst,0.59
+C0045,Candidate_45,B.Com,10,"AWS, Spring Boot, C++, Java",AWS Cloud Practitioner,HR Executive,Experienced in software engineer with focus on C++.,Data Analyst,0.6
+C0046,Candidate_46,M.Sc (Data Science),7,"Data Analysis, Content Writing, SEO, Google Analytics",LinkedIn Power BI,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.75
+C0047,Candidate_47,MBA (HR),8,"SAP, Accounting, Financial Modeling, Excel",Microsoft Certified Data Scientist,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.4
+C0048,Candidate_48,B.Tech (CSE),3,"SEO, Google Analytics, Content Writing, Data Analysis",Udemy Python Bootcamp,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.64
+C0049,Candidate_49,M.Tech (AI),2,"Python, Power BI, SQL, Machine Learning",LinkedIn Power BI,Intern,Experienced in data analyst with focus on Statistics.,Data Analyst,0.62
+C0050,Candidate_50,MCA,3,"Power BI, SQL, Machine Learning, Excel",None,Finance Associate,Experienced in data analyst with focus on Statistics.,Data Analyst,0.52
+C0051,Candidate_51,BCA,9,"Financial Modeling, SAP, Excel, Accounting",Udemy Python Bootcamp,Research Assistant,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.61
+C0052,Candidate_52,M.Tech (AI),10,"Excel, Analytics, HRMS, Recruitment",AWS Cloud Practitioner,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.79
+C0053,Candidate_53,M.Tech (AI),4,"HRMS, Recruitment, Analytics, Excel",Microsoft Certified Data Scientist,Marketing Analyst,Experienced in hr analyst with focus on Communication.,Data Analyst,0.79
+C0054,Candidate_54,B.E (ECE),6,"Content Writing, Data Analysis, Google Analytics, SEO",Google Data Analytics,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0055,Candidate_55,B.Tech (CSE),9,"Data Analysis, SEO, Google Analytics, Content Writing",LinkedIn Power BI,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.67
+C0056,Candidate_56,MCA,9,"REST API, C++, AWS, Spring Boot",Coursera Data Science,Data Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.53
+C0057,Candidate_57,B.Com,2,"Google Analytics, Content Writing, SEO, Data Analysis",None,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.36
+C0058,Candidate_58,B.Com,2,"Google Analytics, SEO, Data Analysis, Content Writing",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.53
+C0059,Candidate_59,B.Com,4,"Content Writing, SEO, Google Analytics, Data Analysis",Udemy Python Bootcamp,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.99
+C0060,Candidate_60,M.Sc (Data Science),3,"Machine Learning, Python, Statistics, Power BI",Microsoft Certified Data Scientist,Research Assistant,Experienced in data analyst with focus on Python.,Data Analyst,0.73
+C0061,Candidate_61,M.Tech (AI),2,"SEO, Content Writing, Data Analysis, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.42
+C0062,Candidate_62,B.E (ECE),2,"Recruitment, Excel, Communication, HRMS",Coursera Data Science,Intern,Experienced in hr analyst with focus on Communication.,Data Analyst,0.35
+C0063,Candidate_63,M.Tech (AI),1,"Excel, Recruitment, HRMS, Analytics",AWS Cloud Practitioner,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.76
+C0064,Candidate_64,B.E (ECE),8,"Recruitment, Analytics, Communication, Excel",Coursera Data Science,HR Executive,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.79
+C0065,Candidate_65,B.Com,2,"SAP, Financial Modeling, Excel, Accounting",Coursera Data Science,Research Assistant,Experienced in finance with focus on SAP.,Data Analyst,0.52
+C0066,Candidate_66,M.Tech (AI),1,"Analytics, Communication, Excel, HRMS",AWS Cloud Practitioner,Data Analyst,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.89
+C0067,Candidate_67,B.Sc (IT),7,"Spring Boot, AWS, C++, REST API",None,Intern,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.68
+C0068,Candidate_68,MCA,3,"SQL, Power BI, Statistics, Excel",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.63
+C0069,Candidate_69,BCA,7,"Python, Excel, SQL, Power BI",Udemy Python Bootcamp,Software Engineer,Experienced in data analyst with focus on Excel.,Data Analyst,0.76
+C0070,Candidate_70,M.Sc (Data Science),7,"SAP, Excel, Financial Modeling, Accounting",Udemy Python Bootcamp,Marketing Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.51
+C0071,Candidate_71,M.Tech (AI),1,"Spring Boot, Java, AWS, REST API",Microsoft Certified Data Scientist,Software Engineer,Experienced in software engineer with focus on REST API.,Data Analyst,0.49
+C0072,Candidate_72,MCA,9,"Recruitment, Communication, Analytics, Excel",AWS Cloud Practitioner,Software Engineer,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0073,Candidate_73,MCA,2,"Recruitment, Excel, HRMS, Communication",Udemy Python Bootcamp,Software Engineer,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.37
+C0074,Candidate_74,B.Tech (CSE),9,"Analytics, Excel, Communication, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.95
+C0075,Candidate_75,BCA,1,"Power BI, Machine Learning, Python, Excel",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Python.,Data Analyst,0.4
+C0076,Candidate_76,MBA (HR),1,"Java, REST API, Spring Boot, AWS",LinkedIn Power BI,Finance Associate,Experienced in software engineer with focus on REST API.,Data Analyst,0.61
+C0077,Candidate_77,BCA,4,"Financial Modeling, Excel, Accounting, SAP",LinkedIn Power BI,Software Engineer,Experienced in finance with focus on Excel.,Data Analyst,0.48
+C0078,Candidate_78,B.E (ECE),2,"C++, Java, REST API, Spring Boot",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.62
+C0079,Candidate_79,B.Tech (CSE),3,"HRMS, Analytics, Recruitment, Excel",AWS Cloud Practitioner,Research Assistant,Experienced in hr analyst with focus on Excel.,Data Analyst,0.76
+C0080,Candidate_80,M.Tech (AI),6,"Statistics, SQL, Machine Learning, Power BI",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Python.,Data Analyst,0.34
+C0081,Candidate_81,MBA (HR),9,"SAP, Excel, Accounting, Financial Modeling",Udemy Python Bootcamp,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.95
+C0082,Candidate_82,MCA,8,"Data Analysis, SEO, Content Writing, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.32
+C0083,Candidate_83,M.Tech (AI),10,"Accounting, SAP, Excel, Financial Modeling",LinkedIn Power BI,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.62
+C0084,Candidate_84,BCA,4,"AWS, REST API, Spring Boot, C++",Google Data Analytics,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.58
+C0085,Candidate_85,M.Sc (Data Science),10,"SQL, Excel, Power BI, Statistics",Coursera Data Science,HR Executive,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.95
+C0086,Candidate_86,MCA,0,"SEO, Google Analytics, Content Writing, Data Analysis",Google Data Analytics,Research Assistant,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.9
+C0087,Candidate_87,B.Tech (CSE),10,"Financial Modeling, Excel, Accounting, SAP",None,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.73
+C0088,Candidate_88,B.Tech (CSE),3,"Excel, Communication, Analytics, HRMS",Udemy Python Bootcamp,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.32
+C0089,Candidate_89,M.Tech (AI),2,"Excel, Recruitment, HRMS, Communication",Google Data Analytics,Software Engineer,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.62
+C0090,Candidate_90,B.E (ECE),10,"REST API, Spring Boot, AWS, C++",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on REST API.,Data Analyst,0.98
+C0091,Candidate_91,M.Tech (AI),7,"Excel, Financial Modeling, Accounting, SAP",LinkedIn Power BI,Data Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.83
+C0092,Candidate_92,B.Com,5,"SAP, Accounting, Excel, Financial Modeling",LinkedIn Power BI,Finance Associate,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.9
+C0093,Candidate_93,BCA,8,"Content Writing, Google Analytics, Data Analysis, SEO",AWS Cloud Practitioner,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.98
+C0094,Candidate_94,M.Tech (AI),9,"Google Analytics, Data Analysis, SEO, Content Writing",Udemy Python Bootcamp,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0095,Candidate_95,B.Sc (IT),7,"SQL, Statistics, Excel, Python",LinkedIn Power BI,Research Assistant,Experienced in data analyst with focus on Power BI.,Data Analyst,0.37
+C0096,Candidate_96,BCA,0,"REST API, C++, Java, AWS",LinkedIn Power BI,HR Executive,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.73
+C0097,Candidate_97,B.Com,10,"Excel, Statistics, Power BI, SQL",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Power BI.,Data Analyst,0.9
+C0098,Candidate_98,B.Tech (CSE),9,"SQL, Excel, Machine Learning, Statistics",Google Data Analytics,Marketing Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.82
+C0099,Candidate_99,B.E (ECE),7,"Spring Boot, Java, REST API, C++",LinkedIn Power BI,Data Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.55
+C0001,Candidate_1,B.E (ECE),0,"Communication, Excel, Recruitment, HRMS",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Excel.,Data Analyst,0.36
+C0002,Candidate_2,B.Com,0,"Python, SQL, Statistics, Excel",None,Data Analyst,Experienced in data analyst with focus on Statistics.,Data Analyst,0.44
+C0003,Candidate_3,MCA,6,"REST API, Spring Boot, Java, AWS",Udemy Python Bootcamp,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.49
+C0004,Candidate_4,M.Tech (AI),5,"Python, Power BI, Machine Learning, SQL",LinkedIn Power BI,HR Executive,Experienced in data analyst with focus on Statistics.,Data Analyst,0.48
+C0005,Candidate_5,B.Tech (CSE),7,"Accounting, Excel, Financial Modeling, SAP",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.7
+C0006,Candidate_6,B.E (ECE),0,"Spring Boot, Java, REST API, AWS",Coursera Data Science,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.74
+C0007,Candidate_7,M.Sc (Data Science),2,"HRMS, Communication, Excel, Analytics",Udemy Python Bootcamp,Intern,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.72
+C0008,Candidate_8,B.Sc (IT),8,"C++, REST API, AWS, Spring Boot",Udemy Python Bootcamp,Intern,Experienced in software engineer with focus on AWS.,Data Analyst,0.45
+C0009,Candidate_9,M.Sc (Data Science),0,"Java, Spring Boot, C++, REST API",Google Data Analytics,Software Engineer,Experienced in software engineer with focus on AWS.,Data Analyst,0.9
+C0010,Candidate_10,M.Sc (Data Science),3,"Data Analysis, Content Writing, Google Analytics, SEO",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.81
+C0011,Candidate_11,MCA,4,"Financial Modeling, SAP, Excel, Accounting",Microsoft Certified Data Scientist,Software Engineer,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.36
+C0012,Candidate_12,B.Tech (CSE),1,"C++, REST API, Spring Boot, Java",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.99
+C0013,Candidate_13,MCA,4,"Accounting, SAP, Financial Modeling, Excel",LinkedIn Power BI,Intern,Experienced in finance with focus on SAP.,Data Analyst,0.38
+C0014,Candidate_14,B.Com,2,"SEO, Content Writing, Google Analytics, Data Analysis",None,Data Analyst,Experienced in marketing with focus on Content Writing.,Data Analyst,0.88
+C0015,Candidate_15,MCA,9,"C++, Spring Boot, Java, REST API",None,HR Executive,Experienced in software engineer with focus on REST API.,Data Analyst,0.31
+C0016,Candidate_16,M.Sc (Data Science),4,"Java, C++, Spring Boot, AWS",Google Data Analytics,Intern,Experienced in software engineer with focus on REST API.,Data Analyst,0.86
+C0017,Candidate_17,MCA,2,"REST API, C++, AWS, Spring Boot",Microsoft Certified Data Scientist,Finance Associate,Experienced in software engineer with focus on C++.,Data Analyst,0.79
+C0018,Candidate_18,B.Com,10,"Analytics, Excel, Recruitment, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0019,Candidate_19,MCA,3,"Excel, Accounting, SAP, Financial Modeling",Microsoft Certified Data Scientist,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.89
+C0020,Candidate_20,B.E (ECE),8,"Spring Boot, REST API, Java, AWS",Udemy Python Bootcamp,Finance Associate,Experienced in software engineer with focus on AWS.,Data Analyst,0.63
+C0021,Candidate_21,BCA,6,"Java, AWS, Spring Boot, C++",AWS Cloud Practitioner,Marketing Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.62
+C0022,Candidate_22,B.Tech (CSE),10,"Python, Power BI, Excel, Machine Learning",Microsoft Certified Data Scientist,Software Engineer,Experienced in data analyst with focus on SQL.,Data Analyst,0.67
+C0023,Candidate_23,B.Sc (IT),6,"Spring Boot, REST API, Java, AWS",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on AWS.,Data Analyst,0.37
+C0024,Candidate_24,MCA,0,"SQL, Machine Learning, Power BI, Statistics",Coursera Data Science,Software Engineer,Experienced in data analyst with focus on Power BI.,Data Analyst,0.92
+C0025,Candidate_25,B.Sc (IT),6,"Power BI, Excel, Machine Learning, SQL",Coursera Data Science,Intern,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.99
+C0026,Candidate_26,MCA,10,"Google Analytics, SEO, Data Analysis, Content Writing",Google Data Analytics,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.82
+C0027,Candidate_27,B.Tech (CSE),0,"Financial Modeling, SAP, Accounting, Excel",None,Data Analyst,Experienced in finance with focus on Excel.,Data Analyst,0.35
+C0028,Candidate_28,B.E (ECE),10,"REST API, Java, Spring Boot, AWS",None,Finance Associate,Experienced in software engineer with focus on Java.,Data Analyst,0.73
+C0029,Candidate_29,B.Com,10,"SAP, Excel, Accounting, Financial Modeling",Microsoft Certified Data Scientist,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.39
+C0030,Candidate_30,MBA (HR),7,"Recruitment, Excel, Communication, Analytics",Google Data Analytics,Finance Associate,Experienced in hr analyst with focus on Communication.,Data Analyst,0.65
+C0031,Candidate_31,B.Sc (IT),5,"SQL, Excel, Statistics, Python",Coursera Data Science,Research Assistant,Experienced in data analyst with focus on Statistics.,Data Analyst,0.79
+C0032,Candidate_32,MCA,0,"SAP, Financial Modeling, Accounting, Excel",AWS Cloud Practitioner,Data Analyst,Experienced in finance with focus on Accounting.,Data Analyst,0.81
+C0033,Candidate_33,B.Sc (IT),4,"Excel, Communication, HRMS, Analytics",Microsoft Certified Data Scientist,Intern,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.65
+C0034,Candidate_34,MBA (HR),0,"Machine Learning, Power BI, Excel, Python",Google Data Analytics,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.74
+C0035,Candidate_35,MBA (HR),2,"Data Analysis, Content Writing, SEO, Google Analytics",Google Data Analytics,Intern,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.68
+C0036,Candidate_36,M.Sc (Data Science),9,"Excel, Financial Modeling, Accounting, SAP",AWS Cloud Practitioner,HR Executive,Experienced in finance with focus on Accounting.,Data Analyst,0.92
+C0037,Candidate_37,M.Tech (AI),10,"Java, Spring Boot, REST API, C++",None,Intern,Experienced in software engineer with focus on C++.,Data Analyst,0.94
+C0038,Candidate_38,M.Tech (AI),2,"REST API, Java, AWS, C++",LinkedIn Power BI,Marketing Analyst,Experienced in software engineer with focus on C++.,Data Analyst,0.48
+C0039,Candidate_39,B.E (ECE),6,"Power BI, SQL, Statistics, Machine Learning",AWS Cloud Practitioner,HR Executive,Experienced in data analyst with focus on SQL.,Data Analyst,0.45
+C0040,Candidate_40,M.Tech (AI),6,"HRMS, Recruitment, Communication, Excel",Udemy Python Bootcamp,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.77
+C0041,Candidate_41,MCA,5,"Python, Excel, SQL, Statistics",AWS Cloud Practitioner,Data Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.71
+C0042,Candidate_42,M.Sc (Data Science),5,"SEO, Google Analytics, Data Analysis, Content Writing",Google Data Analytics,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.3
+C0043,Candidate_43,MCA,10,"Spring Boot, REST API, Java, C++",None,HR Executive,Experienced in software engineer with focus on Java.,Data Analyst,0.8
+C0044,Candidate_44,MBA (HR),8,"Analytics, HRMS, Communication, Excel",None,Software Engineer,Experienced in hr analyst with focus on Communication.,Data Analyst,0.59
+C0045,Candidate_45,B.Com,10,"AWS, Spring Boot, C++, Java",AWS Cloud Practitioner,HR Executive,Experienced in software engineer with focus on C++.,Data Analyst,0.6
+C0046,Candidate_46,M.Sc (Data Science),7,"Data Analysis, Content Writing, SEO, Google Analytics",LinkedIn Power BI,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.75
+C0047,Candidate_47,MBA (HR),8,"SAP, Accounting, Financial Modeling, Excel",Microsoft Certified Data Scientist,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.4
+C0048,Candidate_48,B.Tech (CSE),3,"SEO, Google Analytics, Content Writing, Data Analysis",Udemy Python Bootcamp,Intern,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.64
+C0049,Candidate_49,M.Tech (AI),2,"Python, Power BI, SQL, Machine Learning",LinkedIn Power BI,Intern,Experienced in data analyst with focus on Statistics.,Data Analyst,0.62
+C0050,Candidate_50,MCA,3,"Power BI, SQL, Machine Learning, Excel",None,Finance Associate,Experienced in data analyst with focus on Statistics.,Data Analyst,0.52
+C0051,Candidate_51,BCA,9,"Financial Modeling, SAP, Excel, Accounting",Udemy Python Bootcamp,Research Assistant,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.61
+C0052,Candidate_52,M.Tech (AI),10,"Excel, Analytics, HRMS, Recruitment",AWS Cloud Practitioner,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.79
+C0053,Candidate_53,M.Tech (AI),4,"HRMS, Recruitment, Analytics, Excel",Microsoft Certified Data Scientist,Marketing Analyst,Experienced in hr analyst with focus on Communication.,Data Analyst,0.79
+C0054,Candidate_54,B.E (ECE),6,"Content Writing, Data Analysis, Google Analytics, SEO",Google Data Analytics,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0055,Candidate_55,B.Tech (CSE),9,"Data Analysis, SEO, Google Analytics, Content Writing",LinkedIn Power BI,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.67
+C0056,Candidate_56,MCA,9,"REST API, C++, AWS, Spring Boot",Coursera Data Science,Data Analyst,Experienced in software engineer with focus on REST API.,Data Analyst,0.53
+C0057,Candidate_57,B.Com,2,"Google Analytics, Content Writing, SEO, Data Analysis",None,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.36
+C0058,Candidate_58,B.Com,2,"Google Analytics, SEO, Data Analysis, Content Writing",AWS Cloud Practitioner,Software Engineer,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.53
+C0059,Candidate_59,B.Com,4,"Content Writing, SEO, Google Analytics, Data Analysis",Udemy Python Bootcamp,Finance Associate,Experienced in marketing with focus on SEO.,Data Analyst,0.99
+C0060,Candidate_60,M.Sc (Data Science),3,"Machine Learning, Python, Statistics, Power BI",Microsoft Certified Data Scientist,Research Assistant,Experienced in data analyst with focus on Python.,Data Analyst,0.73
+C0061,Candidate_61,M.Tech (AI),2,"SEO, Content Writing, Data Analysis, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.42
+C0062,Candidate_62,B.E (ECE),2,"Recruitment, Excel, Communication, HRMS",Coursera Data Science,Intern,Experienced in hr analyst with focus on Communication.,Data Analyst,0.35
+C0063,Candidate_63,M.Tech (AI),1,"Excel, Recruitment, HRMS, Analytics",AWS Cloud Practitioner,Finance Associate,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.76
+C0064,Candidate_64,B.E (ECE),8,"Recruitment, Analytics, Communication, Excel",Coursera Data Science,HR Executive,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.79
+C0065,Candidate_65,B.Com,2,"SAP, Financial Modeling, Excel, Accounting",Coursera Data Science,Research Assistant,Experienced in finance with focus on SAP.,Data Analyst,0.52
+C0066,Candidate_66,M.Tech (AI),1,"Analytics, Communication, Excel, HRMS",AWS Cloud Practitioner,Data Analyst,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.89
+C0067,Candidate_67,B.Sc (IT),7,"Spring Boot, AWS, C++, REST API",None,Intern,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.68
+C0068,Candidate_68,MCA,3,"SQL, Power BI, Statistics, Excel",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.63
+C0069,Candidate_69,BCA,7,"Python, Excel, SQL, Power BI",Udemy Python Bootcamp,Software Engineer,Experienced in data analyst with focus on Excel.,Data Analyst,0.76
+C0070,Candidate_70,M.Sc (Data Science),7,"SAP, Excel, Financial Modeling, Accounting",Udemy Python Bootcamp,Marketing Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.51
+C0071,Candidate_71,M.Tech (AI),1,"Spring Boot, Java, AWS, REST API",Microsoft Certified Data Scientist,Software Engineer,Experienced in software engineer with focus on REST API.,Data Analyst,0.49
+C0072,Candidate_72,MCA,9,"Recruitment, Communication, Analytics, Excel",AWS Cloud Practitioner,Software Engineer,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.31
+C0073,Candidate_73,MCA,2,"Recruitment, Excel, HRMS, Communication",Udemy Python Bootcamp,Software Engineer,Experienced in hr analyst with focus on Analytics.,Data Analyst,0.37
+C0074,Candidate_74,B.Tech (CSE),9,"Analytics, Excel, Communication, HRMS",Microsoft Certified Data Scientist,Data Analyst,Experienced in hr analyst with focus on HRMS.,Data Analyst,0.95
+C0075,Candidate_75,BCA,1,"Power BI, Machine Learning, Python, Excel",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Python.,Data Analyst,0.4
+C0076,Candidate_76,MBA (HR),1,"Java, REST API, Spring Boot, AWS",LinkedIn Power BI,Finance Associate,Experienced in software engineer with focus on REST API.,Data Analyst,0.61
+C0077,Candidate_77,BCA,4,"Financial Modeling, Excel, Accounting, SAP",LinkedIn Power BI,Software Engineer,Experienced in finance with focus on Excel.,Data Analyst,0.48
+C0078,Candidate_78,B.E (ECE),2,"C++, Java, REST API, Spring Boot",Coursera Data Science,Marketing Analyst,Experienced in software engineer with focus on AWS.,Data Analyst,0.62
+C0079,Candidate_79,B.Tech (CSE),3,"HRMS, Analytics, Recruitment, Excel",AWS Cloud Practitioner,Research Assistant,Experienced in hr analyst with focus on Excel.,Data Analyst,0.76
+C0080,Candidate_80,M.Tech (AI),6,"Statistics, SQL, Machine Learning, Power BI",LinkedIn Power BI,Software Engineer,Experienced in data analyst with focus on Python.,Data Analyst,0.34
+C0081,Candidate_81,MBA (HR),9,"SAP, Excel, Accounting, Financial Modeling",Udemy Python Bootcamp,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.95
+C0082,Candidate_82,MCA,8,"Data Analysis, SEO, Content Writing, Google Analytics",Udemy Python Bootcamp,HR Executive,Experienced in marketing with focus on Content Writing.,Data Analyst,0.32
+C0083,Candidate_83,M.Tech (AI),10,"Accounting, SAP, Excel, Financial Modeling",LinkedIn Power BI,Research Assistant,Experienced in finance with focus on Excel.,Data Analyst,0.62
+C0084,Candidate_84,BCA,4,"AWS, REST API, Spring Boot, C++",Google Data Analytics,Marketing Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.58
+C0085,Candidate_85,M.Sc (Data Science),10,"SQL, Excel, Power BI, Statistics",Coursera Data Science,HR Executive,Experienced in data analyst with focus on Machine Learning.,Data Analyst,0.95
+C0086,Candidate_86,MCA,0,"SEO, Google Analytics, Content Writing, Data Analysis",Google Data Analytics,Research Assistant,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.9
+C0087,Candidate_87,B.Tech (CSE),10,"Financial Modeling, Excel, Accounting, SAP",None,HR Executive,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.73
+C0088,Candidate_88,B.Tech (CSE),3,"Excel, Communication, Analytics, HRMS",Udemy Python Bootcamp,Marketing Analyst,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.32
+C0089,Candidate_89,M.Tech (AI),2,"Excel, Recruitment, HRMS, Communication",Google Data Analytics,Software Engineer,Experienced in hr analyst with focus on Recruitment.,Data Analyst,0.62
+C0090,Candidate_90,B.E (ECE),10,"REST API, Spring Boot, AWS, C++",Coursera Data Science,Research Assistant,Experienced in software engineer with focus on REST API.,Data Analyst,0.98
+C0091,Candidate_91,M.Tech (AI),7,"Excel, Financial Modeling, Accounting, SAP",LinkedIn Power BI,Data Analyst,Experienced in finance with focus on SAP.,Data Analyst,0.83
+C0092,Candidate_92,B.Com,5,"SAP, Accounting, Excel, Financial Modeling",LinkedIn Power BI,Finance Associate,Experienced in finance with focus on Financial Modeling.,Data Analyst,0.9
+C0093,Candidate_93,BCA,8,"Content Writing, Google Analytics, Data Analysis, SEO",AWS Cloud Practitioner,Research Assistant,Experienced in marketing with focus on Google Analytics.,Data Analyst,0.98
+C0094,Candidate_94,M.Tech (AI),9,"Google Analytics, Data Analysis, SEO, Content Writing",Udemy Python Bootcamp,Marketing Analyst,Experienced in marketing with focus on Data Analysis.,Data Analyst,0.57
+C0095,Candidate_95,B.Sc (IT),7,"SQL, Statistics, Excel, Python",LinkedIn Power BI,Research Assistant,Experienced in data analyst with focus on Power BI.,Data Analyst,0.37
+C0096,Candidate_96,BCA,0,"REST API, C++, Java, AWS",LinkedIn Power BI,HR Executive,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.73
+C0097,Candidate_97,B.Com,10,"Excel, Statistics, Power BI, SQL",Udemy Python Bootcamp,Intern,Experienced in data analyst with focus on Power BI.,Data Analyst,0.9
+C0098,Candidate_98,B.Tech (CSE),9,"SQL, Excel, Machine Learning, Statistics",Google Data Analytics,Marketing Analyst,Experienced in data analyst with focus on Python.,Data Analyst,0.82
+C0099,Candidate_99,B.E (ECE),7,"Spring Boot, Java, REST API, C++",LinkedIn Power BI,Data Analyst,Experienced in software engineer with focus on Spring Boot.,Data Analyst,0.55
